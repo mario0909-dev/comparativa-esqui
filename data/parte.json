@@ -1,0 +1,193 @@
+{
+  "fecha": "2026-12-20",
+  "fuente": "https://www.infonieve.es/parte-de-nieve/",
+  "actualizado_por": "manual",
+  "estaciones": {
+    "Covatilla": {
+      "estado": "turistico",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": "Telesilla solo para uso turístico desde el 18/12"
+    },
+    "Navacerrada": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Valdesquí": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "La Pinilla": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "San Isidro": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Leitariegos": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Valgrande-Pajares": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Fuentes de Invierno": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Alto Campoo": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Manzaneda": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "El Morredero": {
+      "estado": "sin_servicio",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Valdezcaray": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Javalambre": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Valdelinares": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Sierra Nevada": {
+      "estado": "abierta",
+      "km_abiertos": 2.8,
+      "espesor_cm": 40,
+      "nota": ""
+    },
+    "Astún": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": "Reapertura prevista el 22/12"
+    },
+    "Candanchú": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": "Reapertura prevista el 22/12"
+    },
+    "Formigal": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Panticosa": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Cerler": {
+      "estado": "abierta",
+      "km_abiertos": 24,
+      "espesor_cm": 70,
+      "nota": ""
+    },
+    "Baqueira Beret": {
+      "estado": "abierta",
+      "km_abiertos": 58,
+      "espesor_cm": 40,
+      "nota": ""
+    },
+    "Boí Taüll": {
+      "estado": "abierta",
+      "km_abiertos": 14,
+      "espesor_cm": 40,
+      "nota": ""
+    },
+    "Espot": {
+      "estado": "abierta",
+      "km_abiertos": 2,
+      "espesor_cm": 20,
+      "nota": ""
+    },
+    "Port Ainé": {
+      "estado": "abierta",
+      "km_abiertos": 4,
+      "espesor_cm": 20,
+      "nota": ""
+    },
+    "Tavascán": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Port del Comte": {
+      "estado": "abierta",
+      "km_abiertos": 6.5,
+      "espesor_cm": 40,
+      "nota": ""
+    },
+    "La Molina": {
+      "estado": "abierta",
+      "km_abiertos": 4,
+      "espesor_cm": 40,
+      "nota": ""
+    },
+    "Masella": {
+      "estado": "abierta",
+      "km_abiertos": 12,
+      "espesor_cm": 35,
+      "nota": ""
+    },
+    "Vall de Núria": {
+      "estado": "turistico",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": "Solo uso turístico hoy"
+    },
+    "Vallter": {
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": ""
+    },
+    "Grandvalira": {
+      "estado": "abierta",
+      "km_abiertos": 40,
+      "espesor_cm": 60,
+      "nota": ""
+    }
+  }
+}
