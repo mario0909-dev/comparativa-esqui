@@ -46,6 +46,7 @@ nav a:hover{background:#ffffff1a;color:#fff}
 <p>Las 31 estaciones de España (y Grandvalira, en Andorra) vistas desde Salamanca: cuánto se tarda, cuánto cuestan, cómo está la nieve hoy y qué pistas se parecen a las de La Covatilla.</p>
 <div class="kpis"><div style="--c:#d9822b"><b>1 h</b><span>a La Covatilla, la única a menos de 1 h 30</span></div><div style="--c:#f2c14e"><b>3</b><span>más a unas 2 h: Navacerrada, Valdesquí y La Pinilla</span></div><div style="--c:#4fb6a8"><b>~3 h</b><span>León, Asturias y Cantabria, para fin de semana</span></div></div>
 <div class="legend" id="mapleg"></div>
+<a class="hupd" id="hupd" href="#nieve"></a>
 </div>
 <svg id="map" role="img" aria-label="Mapa de España con las estaciones de esquí coloreadas según el tiempo en coche desde Salamanca"></svg>
 </div></header>
@@ -57,10 +58,17 @@ nav a:hover{background:#ffffff1a;color:#fff}
 .status span{color:var(--mut)}
 .status strong{color:var(--c)}
 .key{background:var(--panel);border-radius:12px;padding:14px 16px;margin-top:20px;max-width:900px}
+.upd{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:-6px 0 18px;padding:8px 14px;border-radius:999px;background:var(--panel);font-size:14px}
+.upd i{width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+.upd a{color:var(--ast)}
+.upd.old{background:light-dark(#fff4d6,#3a2f10)}
+.hupd{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:13.5px;color:#c9dbec}
+.hupd i{width:9px;height:9px;border-radius:50%;background:var(--c)}
 </style>
 <section id="nieve"><div class="wrap">
 <h2 id="nh">Nieve hoy</h2>
 <p class="lead" id="nl">Cargando el parte…</p>
+<p class="upd" id="updbox"></p>
 <div class="legend"><span><span class="dot" style="background:#2e9e4f"></span>Abierta</span><span><span class="dot" style="background:#e0a100"></span>Solo uso turístico</span><span><span class="dot" style="background:#8a96a3"></span>Cerrada</span></div>
 <div class="status" id="status"></div>
 <div class="key"><b>Para Salamanca, la clave es la nieve natural.</b> Las estaciones cercanas (Sistema Central y Cordillera Cantábrica) tienen pocos cañones y cotas más bajas, así que abren cuando nieva de verdad. En diciembre seco, la nieve segura está a 6 horas o más: Pirineo y Sierra Nevada.</div>
@@ -388,7 +396,17 @@ addEventListener("claude:export",e=>{e.detail.setRows("#st",S.map(s=>({"Estació
  const open=S.filter(s=>s.st==="abierta").sort((a,b)=>a.t-b.t),near=open.filter(s=>s.t<=240);
  $("nh").textContent=open.length===0?"Nieve hoy: todas las estaciones cerradas":near.length?`Nieve hoy: ${near.length===1?"abierta "+SN(near[0].id)+", a "+hm(near[0].t):near.length+" estaciones abiertas a menos de 4 h"}`:`Nieve hoy: ${open.length} abiertas, la más cercana a ${hm(open[0].t)} (${SN(open[0].id)})`;
  $("nl").textContent=`Parte del ${fs}, ordenado por distancia desde Salamanca. ${open.length} de ${S.length} estaciones con pistas abiertas, ${fmt(open.reduce((a,s)=>a+(s.ko||0),0))} km en total. Mira siempre el parte oficial antes de salir.`;
- $("upd").textContent=`Parte de nieve del ${fs}`;}
+ const hoy=new Date();hoy.setHours(12,0,0,0);const dias=Math.round((hoy-f)/864e5);
+ const u=PARTE.actualizado_en?new Date(PARTE.actualizado_en):null;
+ const uTxt=u&&!isNaN(u)?u.toLocaleString("es-ES",{weekday:"long",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):fs;
+ const quien=PARTE.actualizado_por==="claude-code"?"automáticamente":"a mano";
+ const rel=dias<=0?"hoy":dias===1?"ayer":`hace ${dias} días`;
+ const c=dias<=1?"#2e9e4f":dias<=3?"#e0a100":"#d23b3b";
+ let src="";try{src=new URL(PARTE.fuente).hostname.replace("www.","")}catch(e){}
+ const box=$("updbox");box.style.setProperty("--c",c);box.classList.toggle("old",dias>1);
+ box.innerHTML=`<i></i><span><b>Última actualización:</b> ${esc(uTxt)} (${quien})</span><span>· Parte de ${rel}${src?` · fuente <a href="${esc(PARTE.fuente)}">${esc(src)}</a>`:""}</span>${dias>1?`<span>· Puede estar desactualizado: consulta el parte oficial</span>`:""}`;
+ const h=$("hupd");h.style.setProperty("--c",c);h.innerHTML=`<i></i>Nieve actualizada ${rel} · ${open.length} estaciones abiertas`;
+ $("upd").textContent=`Última actualización: ${uTxt} · parte de nieve del ${fs}`;}
 })().catch(e=>{document.body.insertAdjacentHTML("afterbegin",'<p style="background:#d23b3b;color:#fff;padding:12px;margin:0">No se pudieron cargar los datos. Recarga la página.</p>');console.error(e)});
 </script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>

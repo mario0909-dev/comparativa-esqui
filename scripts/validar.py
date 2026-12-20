@@ -44,6 +44,14 @@ if parte is not None and est is not None:
             errores.append(f"parte.json: fecha {f} en el futuro")
     except Exception:  # noqa: BLE001
         errores.append("parte.json: 'fecha' debe ser AAAA-MM-DD")
+    try:
+        ae = datetime.fromisoformat(parte["actualizado_en"])
+        if ae.date() < f:
+            errores.append("parte.json: 'actualizado_en' es anterior a la fecha del parte")
+    except Exception:  # noqa: BLE001
+        errores.append("parte.json: 'actualizado_en' debe ser fecha y hora ISO, p. ej. 2026-12-21T08:40:00+01:00")
+    if parte.get("actualizado_por") not in ("claude-code", "manual"):
+        errores.append("parte.json: 'actualizado_por' debe ser 'claude-code' o 'manual'")
     pe = parte.get("estaciones", {})
     faltan = set(ids) - set(pe)
     sobran = set(pe) - set(ids)

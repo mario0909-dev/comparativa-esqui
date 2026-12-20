@@ -10,7 +10,7 @@ Actualiza el estado de la nieve de la web siguiendo las reglas de CLAUDE.md.
    - Si infonieve marca «Uso turístico», usa `turistico`.
    - En La Covatilla, si sigue sin pistas abiertas, conserva la nota de uso turístico solo si el parte lo confirma.
    - Si encuentras una reapertura o apertura prevista, ponla en `nota` con la fecha (por ejemplo «Reapertura prevista el 22/12»).
-4. Pon `fecha` con la fecha del parte (AAAA-MM-DD) y `actualizado_por` con `"claude-code"`.
+4. Pon `fecha` con la fecha del parte (AAAA-MM-DD), `actualizado_en` con la fecha y hora actual de Madrid en formato ISO (obtenla con `TZ=Europe/Madrid date -Iseconds`) y `actualizado_por` con `"claude-code"`. La web muestra estos datos como «Última actualización».
 5. Ejecuta `python3 scripts/validar.py`. Si falla, corrige y vuelve a ejecutarlo. No publiques nada que no pase la validación.
 6. Si el parte no ha cambiado respecto al anterior salvo la fecha, actualiza igualmente la fecha.
 7. Haz commit (`Parte de nieve AAAA-MM-DD: N abiertas`) y `git push` a `main`.

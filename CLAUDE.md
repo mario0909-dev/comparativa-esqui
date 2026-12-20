@@ -17,6 +17,7 @@ Web estática (GitHub Pages, rama `main`, carpeta raíz) que compara las estacio
 - Fuente del parte: https://www.infonieve.es/parte-de-nieve/ (el parte oficial de cada estación sirve para confirmar).
 - Los `id` de `parte.json` deben coincidir exactamente con los de `estaciones.json`. En infonieve, «Sierra de Béjar» es `Covatilla` y «Valle Laciana - Leitariegos» es `Leitariegos`.
 - Estados válidos: `abierta`, `turistico`, `cerrada`, `sin_servicio`. Si no está abierta, `km_abiertos` y `espesor_cm` van a `null`.
+- `actualizado_en` (fecha y hora ISO de Madrid) y `actualizado_por` (`claude-code` o `manual`) se muestran en la web como «Última actualización»: ponlos siempre que cambies `parte.json`.
 - `nota`: texto breve en español (máx. 90 caracteres) solo si aporta algo del día, como una reapertura prevista o el uso turístico. Si no, cadena vacía.
 - No toques `index.html` en una actualización de parte. Los textos de la sección «Nieve hoy» se generan solos a partir de `parte.json`.
 - Commits en español, con este formato: `Parte de nieve AAAA-MM-DD: N abiertas`.

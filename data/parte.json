@@ -1,7 +1,8 @@
 {
   "fecha": "2026-12-20",
-  "fuente": "https://www.infonieve.es/parte-de-nieve/",
+  "actualizado_en": "2026-12-20T13:49:00+01:00",
   "actualizado_por": "manual",
+  "fuente": "https://www.infonieve.es/parte-de-nieve/",
   "estaciones": {
     "Covatilla": {
       "estado": "turistico",
