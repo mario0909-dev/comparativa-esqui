@@ -19,7 +19,7 @@ section{padding:44px 0;border-top:1px solid var(--line)}
 .small{font-size:13.5px;color:var(--mut)}
 button,input{font:inherit;color:inherit}
 button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--cov);outline-offset:2px}
-pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
 </style></head><body>
 
 <style>
@@ -27,7 +27,10 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px}
 nav.scroll{display:flex;gap:4px;white-space:nowrap;padding:8px 16px;max-width:1240px;margin:0 auto}
 nav a{flex:none;color:#c9dbec;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
 nav a:hover{background:#ffffff1a;color:#fff}
-@media(min-width:900px){.top{position:sticky;top:0;z-index:5}}
+.top{position:sticky;top:0;z-index:5;box-shadow:0 1px 0 #ffffff14}
+nav a.on{background:#fff;color:#14314f;font-weight:700}
+#totop{position:fixed;right:16px;bottom:16px;z-index:6;width:48px;height:48px;border-radius:50%;border:0;background:var(--navy);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px #0004;opacity:0;pointer-events:none;transition:opacity .2s}
+#totop.v{opacity:1;pointer-events:auto}
 .hero{background:var(--navy);color:#fff;padding:18px 0 30px}
 .hero .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px;align-items:center}
 @media(max-width:860px){.hero .g{grid-template-columns:minmax(0,1fr)}}
@@ -39,7 +42,7 @@ nav a:hover{background:#ffffff1a;color:#fff}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mut);margin:6px 0 12px}
 .hero .legend{color:#c9dbec}
 </style>
-<div class="top"><nav class="scroll" aria-label="Secciones"><a href="#nieve">Nieve hoy</a><a href="#estaciones">Todas las estaciones</a><a href="#planes">Planes desde Salamanca</a><a href="#pendiente">Pendiente</a><a href="#parejas">Pistas parecidas</a><a href="#negras">Negras</a><a href="#comparador">Comparador</a><a href="#fuentes">Fuentes</a></nav></div>
+<div class="top"><nav class="scroll" aria-label="Secciones" id="nav"><a href="#resumen">Resumen</a><a href="#nieve">Nieve hoy</a><a href="#estaciones">Todas las estaciones</a><a href="#planes">Planes desde Salamanca</a><a href="#pendiente">Pendiente</a><a href="#parejas">Pistas parecidas</a><a href="#negras">Negras</a><a href="#comparador">Comparador</a><a href="#fuentes">Fuentes</a></nav></div>
 <header class="hero"><div class="wrap g">
 <div>
 <h1>Esquiar desde Salamanca</h1>
@@ -50,6 +53,55 @@ nav a:hover{background:#ffffff1a;color:#fff}
 </div>
 <svg id="map" role="img" aria-label="Mapa de España con las estaciones de esquí coloreadas según el tiempo en coche desde Salamanca"></svg>
 </div></header>
+
+<style>
+#resumen{border-top:0;padding-top:34px}
+.rhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 20px;margin-bottom:16px}
+.rhead h2{margin:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.tile{background:var(--panel);border-radius:16px;padding:16px;border-top:5px solid var(--c);text-decoration:none;color:inherit;display:block}
+a.tile:hover{outline:2px solid var(--c)}
+.tile span{font-size:13.5px;color:var(--mut);display:block}
+.tile b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.05;margin:4px 0 2px;color:var(--c)}
+.tile small{font-size:14px}
+.waf{margin:22px 0 6px}
+.waf h3{font-size:16px;margin:0 0 8px}
+.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:6px}
+.cell{display:flex;align-items:center;gap:8px;border:0;border-radius:10px;padding:8px 10px;cursor:pointer;text-align:start;background:var(--panel);min-height:52px;border-inline-start:6px solid var(--c);font-size:13.5px;line-height:1.25}
+.cell:hover{outline:2px solid var(--c)}
+.cell b{display:block;font-size:14px}
+.cell em{font-style:normal;color:var(--mut);font-size:12.5px}
+.cell.op{background:light-dark(#e9f7ee,#13301f)}
+.bands{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--mut);margin:4px 0 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.box{background:var(--panel);border-radius:16px;padding:16px}
+.box h3{font-size:17px;margin:0 0 10px;display:flex;justify-content:space-between;gap:8px}
+.box h3 a{font-size:13.5px;font-weight:500;color:var(--ast)}
+.ol{display:grid;gap:6px}
+.orow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px;align-items:center;font-size:14px;border:0;background:none;padding:2px 0;cursor:pointer;text-align:start;color:inherit}
+.orow .bar{height:14px;background:light-dark(#dfe6ed,#26333f);border-radius:4px;position:relative}
+.orow .bar i{position:absolute;inset:0 auto 0 0;background:#2e9e4f;border-radius:4px}
+.orow .bar em{position:absolute;left:calc(100% + -2px);transform:translateX(-100%);top:-1px;font-style:normal;font-size:11.5px;padding:0 4px;color:#fff}
+.orow small{color:var(--mut);display:block;font-size:12.5px}
+.li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px;cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:start;color:inherit}
+.li:last-child{border-bottom:0}
+.li .pill{color:#fff}
+.li span{color:var(--mut);white-space:nowrap}
+.flash{animation:fl 1.6s ease}
+@keyframes fl{0%,40%{background:light-dark(#fff1c2,#4a3a10)}100%{background:transparent}}
+</style>
+<section id="resumen"><div class="wrap">
+<div class="rhead"><h2>Resumen de hoy</h2><span class="upd" id="rupd" style="margin:0"></span></div>
+<div class="tiles" id="tiles"></div>
+<div class="waf"><h3>Las 31 estaciones de un vistazo, de la más cercana a la más lejana</h3>
+<div class="bands" id="wleg"></div>
+<div class="cells" id="cells" style="margin-top:10px"></div></div>
+<div class="cols">
+<div class="box"><h3>Abiertas hoy <a href="#nieve">Ver parte</a></h3><div class="ol" id="openlist"></div></div>
+<div class="box"><h3>Cerca de Salamanca (menos de 4 h) <a href="#estaciones">Ver tabla</a></h3><div id="nearlist"></div></div>
+<div class="box"><h3>Avisos y más baratas <a href="#planes">Planes</a></h3><div id="notes"></div></div>
+</div>
+</div></section>
 
 <style>
 .status{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
@@ -89,13 +141,17 @@ nav a:hover{background:#ffffff1a;color:#fff}
 #st small{color:var(--mut);display:block;font-size:12.5px}
 .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12.5px;font-weight:700;color:#fff;background:var(--c);white-space:nowrap}
 .sim{color:var(--cov);font-weight:700}
+
+@media(max-width:700px){#st thead{display:none}#st,#st tbody{display:block}#st tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;padding:12px;margin-bottom:10px;background:var(--panel);border-radius:12px}
+#st td{border:0;padding:0;font-size:14px}#st td.n{grid-column:1/-1;font-size:16px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+#st td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--mut)}#st td.n::before{content:none}#st .tb{min-width:0}}
 </style>
 <section id="estaciones"><div class="wrap">
 <h2>Todas las estaciones, de la más cercana a la más lejana</h2>
 <p class="lead">Pulsa en las cabeceras para ordenar. «Día de esquí» suma el forfait de adulto y la gasolina de ida y vuelta desde Salamanca (unos 0,11 €/km). La pendiente media en naranja indica que es parecida a la de La Covatilla (10°).</p>
 <div class="flt2" id="zf"></div>
-<div class="scroll"><table id="st" class="stack"><thead><tr>
-<th><button data-k="n">Estación</button></th><th><button data-k="t" data-on>Desde Salamanca</button></th><th><button data-k="km">Km de pistas</button></th><th><button data-k="cmax">Cotas</button></th><th><button data-k="pe">Pendiente media</button></th><th>Nivel</th><th><button data-k="ffn">Forfait día</button></th><th><button data-k="dia">Día de esquí</button></th><th>Hoy</th></tr></thead><tbody></tbody></table></div>
+<div class="scroll"><table id="st"><thead><tr>
+<th><button data-k="n">Estación</button></th><th><button data-k="t" data-on>Desde Salamanca</button></th><th>Hoy</th><th><button data-k="km">Km de pistas</button></th><th><button data-k="cmax">Cotas</button></th><th><button data-k="pe">Pendiente media</button></th><th>Nivel</th><th><button data-k="ffn">Forfait día</button></th><th><button data-k="dia">Día de esquí</button></th></tr></thead><tbody></tbody></table></div>
 <p class="small">Distancias y tiempos aproximados (salvo La Covatilla, 83 km y 1 h). Forfait de adulto en temporada alta 2026-27 donde está publicado; «—» = consulta la web de la estación.</p>
 </div></section>
 
@@ -238,6 +294,7 @@ footer{background:var(--navy);color:#c9dbec;padding:22px 0;font-size:14px}
 </ul>
 </div></section>
 <footer><div class="wrap"><span id="upd">Parte de nieve</span> · Datos orientativos: consulta siempre la web oficial de cada estación.</div></footer>
+<button id="totop" aria-label="Volver arriba">↑</button>
 
 <script>
 (async()=>{
@@ -283,7 +340,7 @@ $("mapleg").innerHTML=[45,120,200,400].map(t=>{const[c,l]=band(t);return `<span>
 
 /* ---------- nieve hoy ---------- */
 const STC={abierta:"#2e9e4f",turistico:"#e0a100",cerrada:"#8a96a3",sinservicio:"#8a96a3"};
-$("status").innerHTML=S.slice().sort((a,b)=>a.t-b.t).map(s=>`<div style="--c:${STC[s.st]}"><b>${esc(s.n)}</b><span>${hm(s.t)} · </span><strong>${s.st==="abierta"?`${dec(s.ko)} de ${dec(s.km)} km · ${s.cm} cm`:s.st==="turistico"?"Uso turístico":s.st==="sinservicio"?"Sin servicio":"Cerrada"}</strong>${s.nota&&s.st!=="abierta"?`<br><span>${esc(s.nota)}</span>`:""}</div>`).join("");
+$("status").innerHTML=S.slice().sort((a,b)=>a.t-b.t).map(s=>`<div style="--c:${STC[s.st]};cursor:pointer" data-id="${esc(s.id)}"><b>${esc(s.n)}</b><span>${hm(s.t)} · </span><strong>${s.st==="abierta"?`${dec(s.ko)} de ${dec(s.km)} km · ${s.cm} cm`:s.st==="turistico"?"Uso turístico":s.st==="sinservicio"?"Sin servicio":"Cerrada"}</strong>${s.nota&&s.st!=="abierta"?`<br><span>${esc(s.nota)}</span>`:""}</div>`).join("");
 
 /* ---------- tabla de estaciones ---------- */
 const ZONES=["Todas","Sistema Central","Cordillera Cantábrica","Sistema Ibérico","Sierra Nevada","Pirineo aragonés","Pirineo catalán","Andorra"];
@@ -292,7 +349,7 @@ $("zf").innerHTML=ZONES.map(z=>`<button data-z="${z}" aria-pressed="${z===zsel}"
 $("zf").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;zsel=b.dataset.z;[...$("zf").children].forEach(x=>x.ariaPressed=String(x.dataset.z===zsel));drawTable()});
 document.querySelector("#st thead").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b)return;const k=b.dataset.k;sd=sk===k?-sd:(k==="km"||k==="cmax"?-1:1);sk=k;document.querySelectorAll("#st th button").forEach(x=>x.toggleAttribute("data-on",x===b));drawTable()});
 function drawTable(){const mt=Math.max(...S.map(s=>s.t));const rows=S.filter(s=>zsel==="Todas"||s.z===zsel).sort((a,b)=>{const x=a[sk],y=b[sk];if(x==null)return 1;if(y==null)return -1;return (typeof x==="string"?x.localeCompare(y):x-y)*sd});
- document.querySelector("#st tbody").innerHTML=rows.map(s=>{const c=band(s.t)[0];return `<tr><td class="n">${esc(s.n)}<small>${esc(s.z)}</small></td><td><div class="tb" style="--c:${c}"><i style="width:${s.t/mt*90}px"></i>${hm(s.t)}</div><small>${s.ver?"":"~"}${fmt(s.dkm)} km</small></td><td>${dec(s.km)} km<small>${s.pi?s.pi+" pistas":""}</small></td><td>${fmt(s.cmin)}-${fmt(s.cmax)} m</td><td>${s.pe!=null?`<span class="${Math.abs(s.pe-10)<=1?"sim":""}">${s.pe}°</span>`:"—"}</td><td>${esc(s.niv)}</td><td>${s.ff!=null?dec(s.ff)+" €":"—"}</td><td>${s.dia!=null?"~"+s.dia+" €":"—"}</td><td><span class="pill" style="--c:${STC[s.st]}">${s.st==="abierta"?dec(s.ko)+" km":s.st==="turistico"?"Turístico":s.st==="sinservicio"?"Sin servicio":"Cerrada"}</span></td></tr>`}).join("")}
+ document.querySelector("#st tbody").innerHTML=rows.map(s=>{const c=band(s.t)[0];return `<tr id="row-${s.id.replace(/\W+/g,"-")}"><td class="n">${esc(s.n)}<small>${esc(s.z)}</small></td><td data-l="Desde Salamanca"><div class="tb" style="--c:${c}"><i style="width:${s.t/mt*90}px"></i>${hm(s.t)}</div><small>${s.ver?"":"~"}${fmt(s.dkm)} km</small></td><td data-l="Hoy"><span class="pill" style="--c:${STC[s.st]}">${s.st==="abierta"?dec(s.ko)+" km":s.st==="turistico"?"Turístico":s.st==="sinservicio"?"Sin servicio":"Cerrada"}</span></td><td data-l="Km de pistas">${dec(s.km)} km<small>${s.pi?s.pi+" pistas":""}</small></td><td data-l="Cotas">${fmt(s.cmin)}-${fmt(s.cmax)} m</td><td data-l="Pendiente media">${s.pe!=null?`<span class="${Math.abs(s.pe-10)<=1?"sim":""}">${s.pe}°</span>`:"—"}</td><td data-l="Nivel">${esc(s.niv)}</td><td data-l="Forfait día">${s.ff!=null?dec(s.ff)+" €":"—"}</td><td data-l="Día de esquí">${s.dia!=null?"~"+s.dia+" €":"—"}</td></tr>`}).join("")}
 
 /* ---------- planes ---------- */
 const PL=[["Un día, con vuelta a casa","#d9822b","Menos de 2 h 30 de coche",[["Covatilla","La más cercana y la más barata de España. Pistas anchas y suaves, ideal para aprender o rodar."],["Valdesquí","La mejor opción de Madrid: más pistas azules y más ambiente. Fines de semana muy llenos."],["La Pinilla","Más empinada que La Covatilla (16° de media): rojas cortas y con chicha."],["Navacerrada","Muy pequeña; compruebe antes que abre."]]],
@@ -407,6 +464,37 @@ addEventListener("claude:export",e=>{e.detail.setRows("#st",S.map(s=>({"Estació
  box.innerHTML=`<i></i><span><b>Última actualización:</b> ${esc(uTxt)} (${quien})</span><span>· Parte de ${rel}${src?` · fuente <a href="${esc(PARTE.fuente)}">${esc(src)}</a>`:""}</span>${dias>1?`<span>· Puede estar desactualizado: consulta el parte oficial</span>`:""}`;
  const h=$("hupd");h.style.setProperty("--c",c);h.innerHTML=`<i></i>Nieve actualizada ${rel} · ${open.length} estaciones abiertas`;
  $("upd").textContent=`Última actualización: ${uTxt} · parte de nieve del ${fs}`;}
+
+/* ---------- resumen ---------- */
+{const STL={abierta:"Abierta",turistico:"Uso turístico",cerrada:"Cerrada",sinservicio:"Sin servicio"};
+ const open=S.filter(s=>s.st==="abierta").sort((a,b)=>a.t-b.t),kmO=open.reduce((a,s)=>a+(s.ko||0),0),kmT=S.reduce((a,s)=>a+s.km,0);
+ const near=S.filter(s=>s.t<=240).sort((a,b)=>a.t-b.t),nearOpen=near.filter(s=>s.st==="abierta");
+ const cm=open.filter(s=>s.cm!=null).sort((a,b)=>b.cm-a.cm)[0];
+ const tiles=[["#2e9e4f",`${open.length}<small> de ${S.length}</small>`,"Estaciones abiertas","#nieve"],
+  ["#2a7ab0",`${fmt(kmO)}<small> km</small>`,`Pistas abiertas de ${fmt(kmT)} km (${Math.round(kmO/kmT*100)} %)`,"#nieve"],
+  [nearOpen.length?"#2e9e4f":"#d23b3b",`${nearOpen.length}<small> de ${near.length}</small>`,"Abiertas a menos de 4 h de Salamanca","#estaciones"],
+  ["#d9822b",open.length?hm(open[0].t):"—",open.length?`Hasta la más cercana abierta: ${SN(open[0].id)}`:"Ninguna abierta","#estaciones"],
+  ["#7a5cc4",cm?`${cm.cm}<small> cm</small>`:"—",cm?`Más nieve: ${SN(cm.id)}`:"Sin datos de espesor","#nieve"]];
+ $("tiles").innerHTML=tiles.map(([c,v,l,h])=>`<a class="tile" href="${h}" style="--c:${c}"><span>${l.split(":")[0]}${l.includes(":")?":":""}</span><b>${v}</b><small>${l.includes(":")?esc(l.split(":")[1].trim()):""}</small></a>`).join("");
+ $("wleg").innerHTML=[["#2e9e4f","Abierta"],["#e0a100","Uso turístico"],["#8a96a3","Cerrada"]].map(([c,l])=>`<span><span class="dot" style="background:${c}"></span>${l}</span>`).join("")+`<span>Pulsa una estación para ver su ficha</span>`;
+ $("cells").innerHTML=S.slice().sort((a,b)=>a.t-b.t).map(s=>`<button class="cell ${s.st==="abierta"?"op":""}" style="--c:${STC[s.st]}" data-id="${esc(s.id)}" title="${esc(s.n)}: ${STL[s.st]}"><span><b>${esc(SN(s.id))}</b><em>${hm(s.t)} · ${s.st==="abierta"?dec(s.ko)+" km · "+(s.cm??"–")+" cm":STL[s.st]}</em></span></button>`).join("");
+ const mk=open.length?Math.max(...open.map(s=>s.km)):1;
+ $("openlist").innerHTML=open.length?open.map(s=>`<button class="orow" data-id="${esc(s.id)}"><span><b>${esc(SN(s.id))}</b><small>${hm(s.t)} · ${s.cm??"–"} cm</small></span><span class="bar" style="width:${Math.max(18,s.km/mk*100)}%"><i style="width:${Math.max(4,s.ko/s.km*100)}%"></i></span></button><div class="small" style="margin:-4px 0 4px">${dec(s.ko)} de ${dec(s.km)} km abiertos</div>`).join(""):`<p class="small">Ninguna estación tiene pistas abiertas hoy.</p>`;
+ $("nearlist").innerHTML=near.map(s=>`<button class="li" data-id="${esc(s.id)}"><b>${esc(SN(s.id))}</b><span>${hm(s.t)} · <span class="pill" style="--c:${STC[s.st]}">${s.st==="abierta"?dec(s.ko)+" km":STL[s.st]}</span></span></button>`).join("");
+ const notes=S.filter(s=>{const p=PARTE.estaciones[s.id]||{};return p.nota}).sort((a,b)=>a.t-b.t).map(s=>`<button class="li" data-id="${esc(s.id)}"><b>${esc(SN(s.id))}</b><span style="white-space:normal;text-align:end">${esc(PARTE.estaciones[s.id].nota)}</span></button>`);
+ const cheap=S.filter(s=>s.dia!=null).sort((a,b)=>a.dia-b.dia).slice(0,4).map(s=>`<button class="li" data-id="${esc(s.id)}"><b>${esc(SN(s.id))}</b><span>~${s.dia} € el día · ${hm(s.t)}</span></button>`);
+ $("notes").innerHTML=(notes.length?`<div class="small" style="margin-bottom:2px">Avisos del parte</div>`+notes.join(""):"")+`<div class="small" style="margin:10px 0 2px">Día de esquí más barato (forfait + gasolina)</div>`+cheap.join("");
+ $("rupd").innerHTML=$("updbox").innerHTML;$("rupd").style.cssText+=$("updbox").style.cssText;
+ const go=id=>{zsel="Todas";[...$("zf").children].forEach(x=>x.ariaPressed=String(x.dataset.z==="Todas"));drawTable();const r=$("row-"+id.replace(/\W+/g,"-"));if(r){r.scrollIntoView({behavior:"smooth",block:"center"});r.classList.remove("flash");void r.offsetWidth;r.classList.add("flash")}};
+ $("resumen").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)go(b.dataset.id)});
+ $("status").addEventListener("click",e=>{const d=e.target.closest("[data-id]");if(d)go(d.dataset.id)});}
+
+/* ---------- navegación ---------- */
+{const links=[...document.querySelectorAll("#nav a")],secs=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+ const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id));const on=links.find(a=>a.classList.contains("on"));if(on){const n=$("nav");n.scrollTo({left:on.offsetLeft-n.clientWidth/2+on.clientWidth/2,behavior:"smooth"})}}})},{rootMargin:"-45% 0px -50% 0px"});
+ secs.forEach(s=>io.observe(s));
+ if(location.hash){const el=document.querySelector(location.hash);if(el)setTimeout(()=>el.scrollIntoView(),50)}
+ const tt=$("totop");addEventListener("scroll",()=>tt.classList.toggle("v",scrollY>900),{passive:true});tt.onclick=()=>scrollTo({top:0,behavior:"smooth"});}
 })().catch(e=>{document.body.insertAdjacentHTML("afterbegin",'<p style="background:#d23b3b;color:#fff;padding:12px;margin:0">No se pudieron cargar los datos. Recarga la página.</p>');console.error(e)});
 </script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
