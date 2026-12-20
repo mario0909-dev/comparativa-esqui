@@ -1,5 +1,5 @@
-# La Covatilla frente al Pirineo
+# Esquiar desde Salamanca
 
-Web que compara las pistas de La Covatilla con las de Astún, Candanchú y Grandvalira: longitud, desnivel, pendiente media, tramo más duro, nieve y distancia desde Madrid. Incluye perfiles de pistas dibujados a escala y un comparador interactivo.
+Web con todas las estaciones de esquí de España (y Grandvalira, en Andorra) vistas desde Salamanca: tiempo en coche, km, cotas, pendiente media, forfait, estado de la nieve y planes de un día, fin de semana o viaje. Incluye la comparativa de pistas con La Covatilla, perfiles dibujados a escala y un comparador interactivo.
 
-Datos de pistas: [Alpturn](https://alpturn.com/) (OpenStreetMap vía OpenSkiMap, ODbL). Datos de estaciones y nieve: fuentes citadas en la propia web (diciembre de 2026). Datos orientativos: consulta siempre la web oficial de cada estación.
+Datos de pistas: [Alpturn](https://alpturn.com/) (OpenStreetMap vía OpenSkiMap, ODbL). Parte de nieve: infonieve.es (20/12/2026). Distancias aproximadas salvo La Covatilla. Datos orientativos: consulta siempre la web oficial de cada estación.
