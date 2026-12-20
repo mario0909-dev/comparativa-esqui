@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Covatilla frente al Pirineo</title>
+<meta name="claude:search" content="Comparativa de pistas de esquí entre La Covatilla y tres estaciones del Pirineo: Astún, Candanchú y Grandvalira. Muestra cifras de cada estación, estado de la nieve, pendientes, parejas de pistas parecidas dibujadas como perfiles inclinados y un comparador donde marcas pistas para verlas como líneas a escala.">
+<meta name="description" content="Qué pistas de Astún, Candanchú y Grandvalira se parecen a las de La Covatilla: longitud, pendiente, desnivel y nieve.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1822);--ink:light-dark(#14212f,#e6edf4);--mut:light-dark(#5a6878,#9fb0c0);--line:light-dark(#dfe6ed,#26333f);--panel:light-dark(#f2f6f9,#16212c);--navy:#14314f;--cov:#d9822b;--ast:light-dark(#2a7ab0,#5aa7dc);--can:light-dark(#3f8f5a,#6cc08a);--gv:light-dark(#b23a5e,#e27396);--V:#2e9e4f;--A:#1f6fd1;--R:#d23b3b;--N:light-dark(#1d1d1d,#eef2f6);--I:#9a7b4f;--yel:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.08;margin:0 0 10px;font-weight:700}
+h3{font-size:19px;margin:0 0 6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+.lead{max-width:70ch;color:var(--mut);margin:0 0 18px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:6px;vertical-align:middle;flex:none}
+.small{font-size:13.5px;color:var(--mut)}
+button,input{font:inherit;color:inherit}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--cov);outline-offset:2px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px}
+</style></head><body>
+
+<style>
+.top{background:var(--navy);color:#fff}
+nav.scroll{display:flex;gap:4px;white-space:nowrap;padding:8px 16px;max-width:1240px;margin:0 auto}
+nav a{color:#c9dbec;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
+nav a:hover{background:#ffffff1a;color:#fff}
+@media(min-width:900px){.top{position:sticky;top:0;z-index:5}}
+.hero{background:var(--navy);color:#fff;padding:18px 0 30px}
+.hero h1{font-size:clamp(34px,5.6vw,54px);line-height:1.04;margin:6px 0 12px;max-width:20ch}
+.hero p{color:#c9dbec;max-width:62ch;margin:0}
+#mtn{display:block;width:100%;height:clamp(220px,34vw,340px);margin-top:18px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mut);margin:6px 0 12px}
+.hero .legend{color:#c9dbec}
+</style>
+<div class="top"><nav class="scroll" aria-label="Secciones"><a href="#estaciones">Estaciones</a><a href="#nieve">Nieve hoy</a><a href="#pendiente">Pendiente</a><a href="#parejas">Pistas parecidas</a><a href="#negras">Negras</a><a href="#comparador">Comparador</a><a href="#fuentes">Fuentes</a></nav></div>
+<header class="hero"><div class="wrap">
+<h1>Una roja de La Covatilla tiene la pendiente de una azul del Pirineo</h1>
+<p>Qué pistas de Astún, Candanchú y Grandvalira se parecen a las de La Covatilla, comparando longitud, pendiente, desnivel, nieve y distancia desde Madrid.</p>
+<svg id="mtn" role="img" aria-label="Las cuatro estaciones dibujadas como montañas según su cota mínima, máxima y kilómetros"></svg>
+<div class="legend"><span><span class="dot" style="background:var(--cov)"></span>La Covatilla</span><span><span class="dot" style="background:var(--ast)"></span>Astún</span><span><span class="dot" style="background:var(--can)"></span>Candanchú</span><span><span class="dot" style="background:var(--gv)"></span>Grandvalira</span><span>Altura = cotas reales · anchura = km esquiables</span></div>
+</div></header>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.card{background:var(--panel);border-radius:14px;padding:16px;border-top:5px solid var(--c)}
+.card h3{color:var(--c)}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:8px 0 0;font-size:15px}
+.card dt{color:var(--mut)}.card dd{margin:0;font-weight:500}
+.bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px;margin-top:26px}
+.bars h3{font-size:16px}
+.brow{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:center;gap:8px;margin:7px 0;font-size:14px}
+.brow b{display:block;height:22px;border-radius:5px;background:var(--c);position:relative}
+.brow b span{position:absolute;left:calc(100% + 6px);top:1px;font-weight:700;color:var(--c);white-space:nowrap}
+</style>
+<section id="estaciones"><div class="wrap">
+<h2>Las cuatro estaciones</h2>
+<p class="lead">La Covatilla es pequeña, alta y está a 2 horas de Madrid. Astún y Candanchú comparten forfait y suman unos 100 km a 5 horas. Grandvalira es la mayor del Pirineo: 215 km, a unas 6 horas y media.</p>
+<div class="cards" id="cards"></div>
+<div class="bars" id="bars"></div>
+</div></section>
+
+<style>
+.snow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.snow div{border-inline-start:5px solid var(--c);padding:4px 0 4px 14px}
+.snow b{color:var(--c);display:block;font-size:17px}
+.snow strong{font-size:26px;display:block;line-height:1.2;margin:4px 0}
+.key{background:var(--panel);border-radius:12px;padding:14px 16px;margin-top:20px;max-width:900px}
+</style>
+<section id="nieve"><div class="wrap">
+<h2>Nieve: la Covatilla depende del cielo</h2>
+<p class="lead">Estado del 19 y 20 de diciembre de 2026. La nieve cambia a diario: mira el parte oficial antes de salir.</p>
+<div class="snow">
+<div style="--c:var(--cov)"><b>La Covatilla</b><strong>Sin esquí aún</strong>Telesilla en marcha solo para uso turístico desde el 18/12 (10:00-15:00), tras dos temporadas parado. Sin parte de pistas abiertas.</div>
+<div style="--c:var(--ast)"><b>Astún</b><strong>Cerrada hoy</strong>Reapertura prevista el martes 22 si lo permiten las condiciones. Abrió el 4/12 con 15-40 cm.</div>
+<div style="--c:var(--can)"><b>Candanchú</b><strong>Cerrada hoy</strong>Mismo parte que Astún (dominio 100K): reapertura prevista el 22/12.</div>
+<div style="--c:var(--gv)"><b>Grandvalira</b><strong>37 de 214 km</strong>Abierta: 30 pistas y 35 remontes el 19/12, espesores de 5 a 50 cm, nieve polvo-dura.</div>
+</div>
+<div class="key"><b>Nieve artificial.</b> La Covatilla tiene 21 cañones y 2,8 km innivados. Astún, 150 cañones (14,5 km); Candanchú, 134 cañones; Grandvalira cubre con cañones unos 126 km. En un invierno seco, el Pirineo sigue abriendo pistas y La Covatilla no.</div>
+</div></section>
+
+<style>
+#strip{display:block;width:100%;height:330px}
+.rank{display:grid;gap:4px;margin-top:20px}
+.rk{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.rk .nm{display:flex;align-items:center;gap:4px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.rk .nm i{font-style:normal;color:var(--mut);font-size:12.5px;margin-inline-start:4px}
+.rk .tr{position:relative;height:18px;background:var(--panel);border-radius:4px}
+.rk .tr b{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--c)}
+.rk .tr s{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink);border-radius:2px;text-decoration:none}
+.rk .tr em{position:absolute;top:0;font-style:normal;font-size:12px;color:var(--mut);white-space:nowrap}
+.rk.cov .nm{font-weight:700}
+@media(max-width:600px){.rk{grid-template-columns:minmax(0,1fr)}.rk .tr{margin-bottom:6px}}
+</style>
+<section id="pendiente"><div class="wrap">
+<h2>La pendiente manda, no el color</h2>
+<p class="lead">Cada punto es una pista, colocada según su pendiente media. Las de La Covatilla no pasan de 14°: es donde el Pirineo pone sus azules y sus rojas más suaves. Casi todas sus negras pasan de 15°.</p>
+<div class="legend" id="leg1"></div>
+<svg id="strip" role="img" aria-label="Pendiente media de todas las pistas de las cuatro estaciones"></svg>
+<h3 style="margin-top:28px">Media y tramo más duro</h3>
+<p class="small">La barra es la pendiente media; la raya negra, el tramo más empinado (50 m). Una pista puede ser suave de media y tener un muro.</p>
+<div class="rank" id="rank"></div>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 18px;min-height:44px;cursor:pointer;font-weight:500}
+.tabs button[aria-selected=true]{background:var(--c);border-color:var(--c);color:#fff}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:14px}
+.pair{background:var(--panel);border-radius:14px;padding:14px}
+.pair .hd{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:14px}
+.pair .hd b{display:flex;align-items:center;font-size:15px}
+.pair .hd span{display:block;color:var(--mut);font-size:12.5px}
+.pair svg{display:block;width:100%;height:120px;margin:6px 0}
+.pair p{margin:0;font-size:14.5px}
+</style>
+<section id="parejas"><div class="wrap">
+<h2>Pistas parecidas, dibujadas a escala</h2>
+<p class="lead">Cada panel sale de un mismo punto: la línea naranja es la pista de La Covatilla y la otra, su pareja. Más larga = pista más larga; más caída = más desnivel. El relieve está exagerado x2 para que se aprecie.</p>
+<div class="tabs" role="tablist" id="ptabs"></div>
+<div class="pairs" id="pairs"></div>
+</div></section>
+
+<style>
+.blk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.blk ol{margin:6px 0 0;padding-inline-start:20px;font-size:14.5px}
+.blk li{margin:3px 0}
+#blacksvg{display:block;width:100%;height:340px;margin-bottom:20px;background:var(--panel);border-radius:14px}
+</style>
+<section id="negras"><div class="wrap">
+<h2>¿Y las negras? La Covatilla no tiene</h2>
+<p class="lead">Lo más empinado de La Covatilla son La Camocha, La Covatilla y El Regajo de las Mulas (13,4-13,9° de media) y el muro de El Canchalón (22° en 50 m). Así se ven frente a las negras de cada estación, todas con la misma longitud para comparar solo la inclinación.</p>
+<svg id="blacksvg" role="img" aria-label="Abanico de inclinación: lo más duro de La Covatilla frente a negras del Pirineo"></svg>
+<div class="blk" id="blk"></div>
+</div></section>
+
+<style>
+#comparador .grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px}
+@media(max-width:900px){#comparador .grid{grid-template-columns:minmax(0,1fr)}}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:0 14px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.bar label{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:14px}
+input[type=range]{width:120px;accent-color:var(--cov)}
+#fig{background:var(--panel);border-radius:14px;padding:8px}
+#svg{display:block;width:100%;height:min(62vh,520px)}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.pre button,.clr{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer;font-size:14px}
+.pre button:hover,.clr:hover{border-color:var(--cov)}
+#tbl{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+#tbl th{text-align:start;color:var(--mut);font-weight:500;border-bottom:1px solid var(--line);padding:6px 4px}
+#tbl td{border-bottom:1px solid var(--line);padding:7px 4px}
+#tbl button{border:0;background:none;color:var(--mut);cursor:pointer;min-height:32px;min-width:32px;font-size:18px}
+aside .flt{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+aside .flt button{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 12px;min-height:36px;cursor:pointer;font-size:13.5px;display:flex;align-items:center}
+aside .flt button[aria-pressed=false]{opacity:.45}
+#q{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-height:44px}
+#list{max-height:520px;overflow-y:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+#list label{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 10px;cursor:pointer;font-size:14.5px;border-bottom:1px solid var(--line)}
+#list label:hover{background:var(--panel)}
+#list input{width:18px;height:18px;accent-color:var(--navy);flex:none}
+#list small{margin-inline-start:auto;color:var(--mut);white-space:nowrap}
+#list .st{width:4px;align-self:stretch;flex:none}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<section id="comparador"><div class="wrap">
+<h2>Comparador: elige las pistas</h2>
+<p class="lead">Marca pistas de cualquiera de las cuatro estaciones y se dibujan como líneas que salen del mismo punto. «A escala real» muestra longitud y caída; «Solo inclinación» las iguala en longitud para comparar el ángulo.</p>
+<div class="grid">
+<div>
+<div class="bar"><div class="seg" role="group" aria-label="Modo"><button id="mReal" aria-pressed="true">A escala real</button><button id="mAng" aria-pressed="false">Solo inclinación</button></div>
+<label for="ex">Relieve x<span id="exv">2</span><input id="ex" type="range" min="1" max="4" step="0.5" value="2"></label></div>
+<div id="fig"><svg id="svg" role="img" aria-label="Perfiles de las pistas seleccionadas"></svg></div>
+<div class="pre" id="pre"></div>
+<div class="scroll"><table id="tbl" class="stack"><thead><tr><th>Pista</th><th>Estación</th><th>Longitud</th><th>Desnivel</th><th>Media</th><th>Tramo más duro</th><th></th></tr></thead><tbody></tbody></table></div>
+</div>
+<aside>
+<h3>Elige pistas</h3>
+<input id="q" type="search" placeholder="Buscar pista…" aria-label="Buscar pista">
+<div class="flt" id="fst" aria-label="Filtrar por estación"></div>
+<div class="flt" id="fdf" aria-label="Filtrar por dificultad"></div>
+<div id="list"></div>
+<p class="small"><span id="nsel">0</span> marcadas · <button class="clr" id="clr">Quitar todas</button></p>
+</aside>
+</div>
+</div></section>
+
+<style>
+#fuentes ul{font-size:14.5px;color:var(--mut);padding-inline-start:20px;max-width:90ch}
+#fuentes a{color:var(--ast)}
+footer{background:var(--navy);color:#c9dbec;padding:22px 0;font-size:14px}
+</style>
+<section id="fuentes"><div class="wrap">
+<h2>Notas y fuentes</h2>
+<ul>
+<li><b>Pistas (longitud, desnivel, pendiente media y tramo más duro):</b> todas de una misma fuente para que sean comparables, <a href="https://alpturn.com/">Alpturn</a>, que las calcula con OpenStreetMap vía OpenSkiMap. Pueden no coincidir con los datos oficiales de cada estación (por ejemplo, la longitud oficial de La Covatilla es 1.430 m y aquí sale 1.286 m). La pendiente media es desnivel / longitud.</li>
+<li><b>Cifras de las estaciones:</b> Turismo de Castilla y León y guía ATUDEM (La Covatilla); meteopirineo.es y Wikipedia (Astún); candanchu.com (Candanchú); infonieve.es, skiinfo y meteopirineo.es (Grandvalira).</li>
+<li><b>Nieve:</b> infonieve.es y astuncandanchu.com (100K, 20/12/2026); infonieve.es y estiber.com (Grandvalira, 19/12/2026); Tribuna de Salamanca, El Debate y Lugares de Nieve (La Covatilla, diciembre de 2026).</li>
+<li><b>Distancias desde Madrid:</b> ATUDEM (La Covatilla), Estiber (Astún-Candanchú), Daytrip y Calcularruta (Andorra).</li>
+<li>Faltan en el comparador las pistas sin datos fiables en OpenStreetMap y algunas muy cortas de enlace.</li>
+</ul>
+</div></section>
+<footer><div class="wrap">Comparativa hecha el 20 de diciembre de 2026 · Datos orientativos: consulta siempre la web oficial de cada estación.</div></footer>
+
+<script>
+{
+const D=[{"e": "Covatilla", "n": "Debutantes I", "d": "V", "l": 193, "h": 25, "a": 7.4, "p": 13.1, "m": 9}, {"e": "Covatilla", "n": "Debutantes II", "d": "V", "l": 211, "h": 27, "a": 7.4, "p": 12.9, "m": 10}, {"e": "Covatilla", "n": "Debutantes III", "d": "V", "l": 209, "h": 27, "a": 7.4, "p": 13.0, "m": 10}, {"e": "Covatilla", "n": "Debutantes IV", "d": "V", "l": 233, "h": 25, "a": 6.2, "p": 10.8, "m": 10}, {"e": "Covatilla", "n": "La Muchachina", "d": "V", "l": 2177, "h": 272, "a": 7.2, "p": 12.6, "m": 13}, {"e": "Covatilla", "n": "Canchal Negro", "d": "A", "l": 562, "h": 92, "a": 9.4, "p": 16.6, "m": 11}, {"e": "Covatilla", "n": "El Cerrojo", "d": "A", "l": 1534, "h": 263, "a": 9.9, "p": 17.4, "m": 16}, {"e": "Covatilla", "n": "Las Cimeras", "d": "A", "l": 745, "h": 144, "a": 11.1, "p": 19.7, "m": 14}, {"e": "Covatilla", "n": "Las Cimeras (natural)", "d": "A", "l": 524, "h": 75, "a": 8.2, "p": 14.5, "m": 11}, {"e": "Covatilla", "n": "Las Serenitas", "d": "A", "l": 547, "h": 90, "a": 9.5, "p": 16.7, "m": 12}, {"e": "Covatilla", "n": "El Calvitero (natural)", "d": "R", "l": 1044, "h": 133, "a": 7.3, "p": 12.8, "m": 16}, {"e": "Covatilla", "n": "El Canchalón (natural)", "d": "R", "l": 1159, "h": 229, "a": 11.4, "p": 20.2, "m": 22}, {"e": "Covatilla", "n": "El Regajo de las Mulas", "d": "R", "l": 1187, "h": 275, "a": 13.4, "p": 23.8, "m": 17}, {"e": "Covatilla", "n": "El Regato del Oso", "d": "R", "l": 698, "h": 138, "a": 11.4, "p": 20.2, "m": 17}, {"e": "Covatilla", "n": "La Camocha (natural)", "d": "R", "l": 467, "h": 112, "a": 13.9, "p": 24.7, "m": 19}, {"e": "Covatilla", "n": "La Cardosa (natural)", "d": "R", "l": 1098, "h": 99, "a": 5.2, "p": 9.1, "m": 19}, {"e": "Covatilla", "n": "La Covatilla", "d": "R", "l": 1286, "h": 303, "a": 13.6, "p": 24.2, "m": 16}, {"e": "Covatilla", "n": "Regajo de las Mulas (natural)", "d": "R", "l": 611, "h": 90, "a": 8.5, "p": 14.9, "m": 15}, {"e": "Astún", "n": "Ballón", "d": "V", "l": 64, "h": 7, "a": 6.3, "p": 11.0, "m": 7}, {"e": "Astún", "n": "Debutantes Manantiales", "d": "V", "l": 373, "h": 32, "a": 4.9, "p": 8.6, "m": 8}, {"e": "Astún", "n": "Prado Blanco", "d": "V", "l": 518, "h": 34, "a": 3.8, "p": 6.6, "m": 9}, {"e": "Astún", "n": "Águila", "d": "A", "l": 1085, "h": 173, "a": 9.2, "p": 16.2, "m": 26}, {"e": "Astún", "n": "Balsas", "d": "A", "l": 655, "h": 103, "a": 9.0, "p": 15.9, "m": 16}, {"e": "Astún", "n": "Enlace Anayet", "d": "A", "l": 678, "h": 66, "a": 5.6, "p": 9.8, "m": 19}, {"e": "Astún", "n": "Enlace Canal Roya", "d": "A", "l": 265, "h": 24, "a": 5.2, "p": 9.1, "m": 10}, {"e": "Astún", "n": "Las Mugas", "d": "A", "l": 656, "h": 158, "a": 13.9, "p": 24.8, "m": 23}, {"e": "Astún", "n": "Manantiales", "d": "A", "l": 256, "h": 56, "a": 12.6, "p": 22.4, "m": 16}, {"e": "Astún", "n": "Pista de La Raca", "d": "A", "l": 1636, "h": 110, "a": 3.9, "p": 6.7, "m": 8}, {"e": "Astún", "n": "Pradera", "d": "A", "l": 978, "h": 126, "a": 7.4, "p": 13.0, "m": 22}, {"e": "Astún", "n": "Sarrios", "d": "A", "l": 638, "h": 158, "a": 14.3, "p": 25.6, "m": 22}, {"e": "Astún", "n": "Slalom Infantil", "d": "A", "l": 414, "h": 111, "a": 15.6, "p": 27.8, "m": 30}, {"e": "Astún", "n": "Tascal", "d": "A", "l": 205, "h": 26, "a": 7.3, "p": 12.8, "m": 8}, {"e": "Astún", "n": "Toboganes", "d": "A", "l": 596, "h": 117, "a": 11.3, "p": 20.0, "m": 18}, {"e": "Astún", "n": "Anayet", "d": "R", "l": 1095, "h": 265, "a": 14.0, "p": 24.9, "m": 22}, {"e": "Astún", "n": "Arándanos", "d": "R", "l": 335, "h": 124, "a": 21.7, "p": 39.8, "m": 27}, {"e": "Astún", "n": "Arañones", "d": "R", "l": 353, "h": 98, "a": 16.1, "p": 28.9, "m": 24}, {"e": "Astún", "n": "Bucardo", "d": "R", "l": 250, "h": 86, "a": 20.1, "p": 36.6, "m": 22}, {"e": "Astún", "n": "Canal Roya", "d": "R", "l": 806, "h": 204, "a": 14.7, "p": 26.2, "m": 26}, {"e": "Astún", "n": "El Monje", "d": "R", "l": 199, "h": 28, "a": 8.1, "p": 14.2, "m": 15}, {"e": "Astún", "n": "Estadio Las Marmotas", "d": "R", "l": 493, "h": 153, "a": 18.1, "p": 32.6, "m": 24}, {"e": "Astún", "n": "Gamusino", "d": "R", "l": 429, "h": 83, "a": 11.2, "p": 19.7, "m": 13}, {"e": "Astún", "n": "La Rabosa", "d": "R", "l": 376, "h": 83, "a": 12.8, "p": 22.6, "m": 22}, {"e": "Astún", "n": "La Raca", "d": "R", "l": 2187, "h": 584, "a": 15.5, "p": 27.7, "m": 28}, {"e": "Astún", "n": "La Secreta", "d": "R", "l": 785, "h": 236, "a": 17.5, "p": 31.5, "m": 24}, {"e": "Astún", "n": "Los Lirios", "d": "R", "l": 733, "h": 183, "a": 14.5, "p": 25.8, "m": 28}, {"e": "Astún", "n": "Muros", "d": "R", "l": 1366, "h": 375, "a": 15.9, "p": 28.5, "m": 26}, {"e": "Astún", "n": "Narcisos", "d": "R", "l": 1143, "h": 294, "a": 14.9, "p": 26.6, "m": 21}, {"e": "Astún", "n": "Pastores", "d": "R", "l": 914, "h": 255, "a": 16.2, "p": 29.1, "m": 27}, {"e": "Astún", "n": "Slalom", "d": "R", "l": 457, "h": 147, "a": 18.8, "p": 34.0, "m": 25}, {"e": "Astún", "n": "Tritón", "d": "R", "l": 308, "h": 77, "a": 14.5, "p": 25.8, "m": 16}, {"e": "Astún", "n": "Trompetas", "d": "R", "l": 804, "h": 190, "a": 13.7, "p": 24.3, "m": 18}, {"e": "Astún", "n": "Don Simón", "d": "N", "l": 494, "h": 151, "a": 17.8, "p": 32.1, "m": 30}, {"e": "Astún", "n": "Escalar", "d": "N", "l": 214, "h": 83, "a": 22.8, "p": 42.1, "m": 28}, {"e": "Astún", "n": "Ibones", "d": "N", "l": 512, "h": 161, "a": 18.3, "p": 33.1, "m": 27}, {"e": "Astún", "n": "La Pala del Pister", "d": "N", "l": 345, "h": 107, "a": 18.1, "p": 32.6, "m": 32}, {"e": "Astún", "n": "Llanos del Sol", "d": "N", "l": 1430, "h": 373, "a": 15.1, "p": 27.0, "m": 32}, {"e": "Astún", "n": "Los Tubos", "d": "N", "l": 276, "h": 93, "a": 19.7, "p": 35.8, "m": 24}, {"e": "Astún", "n": "Malacara", "d": "N", "l": 349, "h": 103, "a": 17.2, "p": 30.9, "m": 33}, {"e": "Astún", "n": "Olímpica", "d": "N", "l": 610, "h": 241, "a": 23.3, "p": 43.0, "m": 33}, {"e": "Astún", "n": "Paniquesa", "d": "N", "l": 496, "h": 117, "a": 13.6, "p": 24.3, "m": 39}, {"e": "Astún", "n": "Parapente", "d": "N", "l": 980, "h": 346, "a": 20.7, "p": 37.7, "m": 34}, {"e": "Astún", "n": "Somport", "d": "N", "l": 1162, "h": 364, "a": 18.3, "p": 33.0, "m": 34}, {"e": "Astún", "n": "Trampolín", "d": "N", "l": 392, "h": 133, "a": 19.8, "p": 36.1, "m": 34}, {"e": "Astún", "n": "Truchas", "d": "N", "l": 307, "h": 93, "a": 17.6, "p": 31.8, "m": 28}, {"e": "Candanchú", "n": "Ciudad de Piedra", "d": "V", "l": 386, "h": 39, "a": 5.8, "p": 10.2, "m": 8}, {"e": "Candanchú", "n": "Debutantes Alto", "d": "V", "l": 142, "h": 20, "a": 8.1, "p": 14.2, "m": 11}, {"e": "Candanchú", "n": "Debutantes II", "d": "V", "l": 425, "h": 48, "a": 6.5, "p": 11.4, "m": 9}, {"e": "Candanchú", "n": "Pista Grande I", "d": "V", "l": 348, "h": 13, "a": 2.1, "p": 3.7, "m": 25}, {"e": "Candanchú", "n": "Pista Grande II", "d": "V", "l": 373, "h": 23, "a": 3.5, "p": 6.2, "m": 19}, {"e": "Candanchú", "n": "Aralar", "d": "A", "l": 364, "h": 91, "a": 14.5, "p": 25.8, "m": 24}, {"e": "Candanchú", "n": "Diagonal B12-Río", "d": "A", "l": 501, "h": 62, "a": 7.1, "p": 12.5, "m": 13}, {"e": "Candanchú", "n": "El Bucardo", "d": "A", "l": 386, "h": 48, "a": 7.1, "p": 12.5, "m": 12}, {"e": "Candanchú", "n": "Nido", "d": "A", "l": 370, "h": 78, "a": 12.2, "p": 21.6, "m": 16}, {"e": "Candanchú", "n": "Olla-Aralar", "d": "A", "l": 274, "h": 55, "a": 11.6, "p": 20.5, "m": 16}, {"e": "Candanchú", "n": "Pista Fácil", "d": "A", "l": 967, "h": 118, "a": 7.0, "p": 12.3, "m": 13}, {"e": "Candanchú", "n": "Puente", "d": "A", "l": 313, "h": 44, "a": 8.1, "p": 14.2, "m": 24}, {"e": "Candanchú", "n": "Regreso", "d": "A", "l": 417, "h": 26, "a": 3.6, "p": 6.2, "m": 12}, {"e": "Candanchú", "n": "Rey Juan Carlos", "d": "A", "l": 1751, "h": 332, "a": 10.9, "p": 19.3, "m": 20}, {"e": "Candanchú", "n": "Rinconada", "d": "A", "l": 1073, "h": 229, "a": 12.3, "p": 21.8, "m": 23}, {"e": "Candanchú", "n": "Usones", "d": "A", "l": 229, "h": 56, "a": 14.2, "p": 25.2, "m": 28}, {"e": "Candanchú", "n": "Alto Aragón Inferior", "d": "R", "l": 516, "h": 187, "a": 21.2, "p": 38.9, "m": 25}, {"e": "Candanchú", "n": "Alto Aragón Superior", "d": "R", "l": 772, "h": 223, "a": 16.8, "p": 30.2, "m": 23}, {"e": "Candanchú", "n": "Aludes", "d": "R", "l": 1362, "h": 281, "a": 11.9, "p": 21.1, "m": 25}, {"e": "Candanchú", "n": "Ángulo Tuca", "d": "R", "l": 396, "h": 116, "a": 17.0, "p": 30.6, "m": 28}, {"e": "Candanchú", "n": "Aralar II", "d": "R", "l": 320, "h": 105, "a": 19.2, "p": 34.7, "m": 24}, {"e": "Candanchú", "n": "Baches", "d": "R", "l": 266, "h": 48, "a": 10.4, "p": 18.3, "m": 25}, {"e": "Candanchú", "n": "Candanchú Esquí Club", "d": "R", "l": 301, "h": 111, "a": 21.6, "p": 39.7, "m": 28}, {"e": "Candanchú", "n": "Central Tuca", "d": "R", "l": 398, "h": 116, "a": 16.9, "p": 30.5, "m": 29}, {"e": "Candanchú", "n": "Cornisas", "d": "R", "l": 578, "h": 175, "a": 17.6, "p": 31.8, "m": 29}, {"e": "Candanchú", "n": "Lomas", "d": "R", "l": 717, "h": 175, "a": 14.1, "p": 25.2, "m": 26}, {"e": "Candanchú", "n": "Marmotas", "d": "R", "l": 296, "h": 80, "a": 15.7, "p": 28.1, "m": 22}, {"e": "Candanchú", "n": "Paso Tortiellas", "d": "R", "l": 392, "h": 131, "a": 19.5, "p": 35.5, "m": 23}, {"e": "Candanchú", "n": "Sarrios", "d": "R", "l": 1331, "h": 351, "a": 15.3, "p": 27.3, "m": 28}, {"e": "Candanchú", "n": "Slalom", "d": "R", "l": 318, "h": 47, "a": 8.5, "p": 14.9, "m": 24}, {"e": "Candanchú", "n": "Stadio Slalom", "d": "R", "l": 740, "h": 209, "a": 16.4, "p": 29.4, "m": 29}, {"e": "Candanchú", "n": "Standard", "d": "R", "l": 762, "h": 242, "a": 18.5, "p": 33.5, "m": 29}, {"e": "Candanchú", "n": "Tobazo", "d": "R", "l": 425, "h": 124, "a": 17.0, "p": 30.5, "m": 21}, {"e": "Candanchú", "n": "Tubo Olla", "d": "R", "l": 463, "h": 171, "a": 21.7, "p": 39.7, "m": 26}, {"e": "Candanchú", "n": "Tubo Tobazo", "d": "R", "l": 697, "h": 246, "a": 20.7, "p": 37.7, "m": 27}, {"e": "Candanchú", "n": "Carabineros", "d": "N", "l": 1197, "h": 348, "a": 16.9, "p": 30.4, "m": 28}, {"e": "Candanchú", "n": "Cascada", "d": "N", "l": 404, "h": 137, "a": 19.8, "p": 36.0, "m": 35}, {"e": "Candanchú", "n": "Crestas", "d": "N", "l": 491, "h": 207, "a": 24.9, "p": 46.5, "m": 32}, {"e": "Candanchú", "n": "Lisos", "d": "N", "l": 403, "h": 91, "a": 13.1, "p": 23.2, "m": 30}, {"e": "Candanchú", "n": "Mariposas", "d": "N", "l": 430, "h": 154, "a": 21.0, "p": 38.4, "m": 33}, {"e": "Candanchú", "n": "Mirador del Aspe", "d": "N", "l": 991, "h": 216, "a": 12.6, "p": 22.3, "m": 28}, {"e": "Candanchú", "n": "Navarros", "d": "N", "l": 807, "h": 239, "a": 17.2, "p": 31.0, "m": 30}, {"e": "Candanchú", "n": "Paso Pastor", "d": "N", "l": 585, "h": 179, "a": 17.8, "p": 32.1, "m": 33}, {"e": "Candanchú", "n": "Quebrantahuesos", "d": "N", "l": 410, "h": 146, "a": 20.9, "p": 38.1, "m": 29}, {"e": "Candanchú", "n": "Tubo Kaduff", "d": "N", "l": 220, "h": 100, "a": 27.0, "p": 51.0, "m": 32}, {"e": "Candanchú", "n": "Tubo Tuca", "d": "N", "l": 320, "h": 103, "a": 18.8, "p": 34.0, "m": 33}, {"e": "Candanchú", "n": "Pala del Solano (doble negra)", "d": "N", "l": 390, "h": 149, "a": 22.5, "p": 41.3, "m": 31}, {"e": "Candanchú", "n": "La Zapatilla (itinerario)", "d": "I", "l": 1104, "h": 476, "a": 25.5, "p": 47.8, "m": 39}, {"e": "Candanchú", "n": "Loma Verde (itinerario)", "d": "I", "l": 2907, "h": 619, "a": 12.3, "p": 21.8, "m": 33}, {"e": "Grandvalira", "n": "Circuit infantil", "d": "V", "l": 1082, "h": 130, "a": 6.9, "p": 12.1, "m": 11}, {"e": "Grandvalira", "n": "Forest Pas", "d": "V", "l": 309, "h": 22, "a": 4.1, "p": 7.1, "m": 6}, {"e": "Grandvalira", "n": "Jardí Grau Roig", "d": "V", "l": 606, "h": 83, "a": 7.9, "p": 13.8, "m": 9}, {"e": "Grandvalira", "n": "Júnior", "d": "V", "l": 914, "h": 142, "a": 8.9, "p": 15.7, "m": 15}, {"e": "Grandvalira", "n": "Kid's Forest", "d": "V", "l": 721, "h": 74, "a": 5.9, "p": 10.3, "m": 13}, {"e": "Grandvalira", "n": "Pista Escola", "d": "V", "l": 1889, "h": 203, "a": 6.2, "p": 10.8, "m": 13}, {"e": "Grandvalira", "n": "Valira 1", "d": "V", "l": 1466, "h": 115, "a": 4.5, "p": 7.9, "m": 16}, {"e": "Grandvalira", "n": "Valira 2", "d": "V", "l": 1465, "h": 109, "a": 4.3, "p": 7.5, "m": 13}, {"e": "Grandvalira", "n": "Astoret", "d": "A", "l": 894, "h": 119, "a": 7.6, "p": 13.4, "m": 15}, {"e": "Grandvalira", "n": "Baladre", "d": "A", "l": 323, "h": 25, "a": 4.4, "p": 7.8, "m": 8}, {"e": "Grandvalira", "n": "Bordes I", "d": "A", "l": 336, "h": 37, "a": 6.3, "p": 11.1, "m": 11}, {"e": "Grandvalira", "n": "Bordes II", "d": "A", "l": 684, "h": 46, "a": 3.9, "p": 6.7, "m": 10}, {"e": "Grandvalira", "n": "Bosc", "d": "A", "l": 971, "h": 188, "a": 11.2, "p": 19.7, "m": 17}, {"e": "Grandvalira", "n": "Bosc Fosc", "d": "A", "l": 2495, "h": 368, "a": 8.5, "p": 14.9, "m": 15}, {"e": "Grandvalira", "n": "Bosquet", "d": "A", "l": 546, "h": 82, "a": 8.6, "p": 15.2, "m": 14}, {"e": "Grandvalira", "n": "Cadernera", "d": "A", "l": 662, "h": 106, "a": 9.2, "p": 16.2, "m": 12}, {"e": "Grandvalira", "n": "Camí dels Pessons", "d": "A", "l": 1437, "h": 183, "a": 7.3, "p": 12.8, "m": 16}, {"e": "Grandvalira", "n": "Clot", "d": "A", "l": 947, "h": 82, "a": 5.0, "p": 8.7, "m": 11}, {"e": "Grandvalira", "n": "Cortalets", "d": "A", "l": 1079, "h": 171, "a": 9.1, "p": 16.1, "m": 16}, {"e": "Grandvalira", "n": "Cortals", "d": "A", "l": 755, "h": 62, "a": 4.7, "p": 8.2, "m": 7}, {"e": "Grandvalira", "n": "Daina", "d": "A", "l": 893, "h": 75, "a": 4.8, "p": 8.4, "m": 14}, {"e": "Grandvalira", "n": "Esquirol", "d": "A", "l": 5412, "h": 820, "a": 8.7, "p": 15.3, "m": 21}, {"e": "Grandvalira", "n": "Fletxa", "d": "A", "l": 993, "h": 171, "a": 9.9, "p": 17.5, "m": 18}, {"e": "Grandvalira", "n": "Forest Cross", "d": "A", "l": 656, "h": 115, "a": 10.1, "p": 17.8, "m": 16}, {"e": "Grandvalira", "n": "Fugida II", "d": "A", "l": 597, "h": 85, "a": 8.2, "p": 14.4, "m": 12}, {"e": "Grandvalira", "n": "Fugida III", "d": "A", "l": 263, "h": 47, "a": 10.3, "p": 18.2, "m": 11}, {"e": "Grandvalira", "n": "Fura", "d": "A", "l": 1322, "h": 187, "a": 8.1, "p": 14.3, "m": 19}, {"e": "Grandvalira", "n": "Gall de Bosc", "d": "A", "l": 7743, "h": 853, "a": 6.3, "p": 11.1, "m": 16}, {"e": "Grandvalira", "n": "Geneta", "d": "A", "l": 309, "h": 39, "a": 7.3, "p": 12.7, "m": 12}, {"e": "Grandvalira", "n": "Guineu", "d": "A", "l": 2442, "h": 481, "a": 11.4, "p": 20.1, "m": 21}, {"e": "Grandvalira", "n": "Isards", "d": "A", "l": 855, "h": 169, "a": 11.4, "p": 20.2, "m": 19}, {"e": "Grandvalira", "n": "L'Avi", "d": "A", "l": 1275, "h": 202, "a": 9.1, "p": 16.0, "m": 18}, {"e": "Grandvalira", "n": "La Burna", "d": "A", "l": 404, "h": 37, "a": 5.3, "p": 9.2, "m": 10}, {"e": "Grandvalira", "n": "Les Deveses", "d": "A", "l": 455, "h": 63, "a": 8.0, "p": 14.0, "m": 11}, {"e": "Grandvalira", "n": "Marmota", "d": "A", "l": 1149, "h": 197, "a": 9.9, "p": 17.4, "m": 17}, {"e": "Grandvalira", "n": "Mont Magic", "d": "A", "l": 871, "h": 132, "a": 8.7, "p": 15.3, "m": 18}, {"e": "Grandvalira", "n": "Neret", "d": "A", "l": 668, "h": 72, "a": 6.2, "p": 10.8, "m": 8}, {"e": "Grandvalira", "n": "Obac de la Solana", "d": "A", "l": 882, "h": 167, "a": 10.9, "p": 19.3, "m": 19}, {"e": "Grandvalira", "n": "Obaga", "d": "A", "l": 2754, "h": 379, "a": 7.9, "p": 13.9, "m": 18}, {"e": "Grandvalira", "n": "Oreneta", "d": "A", "l": 870, "h": 167, "a": 11.1, "p": 19.6, "m": 17}, {"e": "Grandvalira", "n": "Ós", "d": "A", "l": 3381, "h": 533, "a": 9.1, "p": 16.0, "m": 19}, {"e": "Grandvalira", "n": "Pala Nova (azul)", "d": "A", "l": 553, "h": 101, "a": 10.5, "p": 18.6, "m": 16}, {"e": "Grandvalira", "n": "Paniquera", "d": "A", "l": 583, "h": 100, "a": 9.9, "p": 17.4, "m": 15}, {"e": "Grandvalira", "n": "Pastora", "d": "A", "l": 2223, "h": 400, "a": 10.4, "p": 18.3, "m": 18}, {"e": "Grandvalira", "n": "Perdiu", "d": "A", "l": 417, "h": 69, "a": 9.5, "p": 16.8, "m": 14}, {"e": "Grandvalira", "n": "Pi de Migdia", "d": "A", "l": 875, "h": 126, "a": 8.3, "p": 14.6, "m": 12}, {"e": "Grandvalira", "n": "Picot", "d": "A", "l": 386, "h": 69, "a": 10.3, "p": 18.2, "m": 16}, {"e": "Grandvalira", "n": "Pioners", "d": "A", "l": 322, "h": 77, "a": 13.8, "p": 24.6, "m": 17}, {"e": "Grandvalira", "n": "Port", "d": "A", "l": 1899, "h": 276, "a": 8.4, "p": 14.7, "m": 16}, {"e": "Grandvalira", "n": "Portella", "d": "A", "l": 1269, "h": 213, "a": 9.7, "p": 17.0, "m": 17}, {"e": "Grandvalira", "n": "Riu Cubil", "d": "A", "l": 1706, "h": 206, "a": 6.9, "p": 12.2, "m": 14}, {"e": "Grandvalira", "n": "Rossinyol", "d": "A", "l": 2531, "h": 485, "a": 11.0, "p": 19.5, "m": 20}, {"e": "Grandvalira", "n": "Solana", "d": "A", "l": 1284, "h": 226, "a": 10.1, "p": 17.9, "m": 23}, {"e": "Grandvalira", "n": "Solanella XL", "d": "A", "l": 3518, "h": 540, "a": 8.8, "p": 15.5, "m": 17}, {"e": "Grandvalira", "n": "Teixó", "d": "A", "l": 886, "h": 170, "a": 11.1, "p": 19.6, "m": 22}, {"e": "Grandvalira", "n": "Tobogan", "d": "A", "l": 624, "h": 89, "a": 8.2, "p": 14.4, "m": 16}, {"e": "Grandvalira", "n": "Tortuga", "d": "A", "l": 1596, "h": 227, "a": 8.2, "p": 14.4, "m": 16}, {"e": "Grandvalira", "n": "Tubs", "d": "A", "l": 1551, "h": 301, "a": 11.2, "p": 19.8, "m": 18}, {"e": "Grandvalira", "n": "Variant Ós", "d": "A", "l": 754, "h": 78, "a": 5.9, "p": 10.4, "m": 11}, {"e": "Grandvalira", "n": "Variant Tamarro", "d": "A", "l": 425, "h": 79, "a": 10.7, "p": 18.9, "m": 19}, {"e": "Grandvalira", "n": "Xicoia", "d": "A", "l": 594, "h": 124, "a": 12.0, "p": 21.3, "m": 15}, {"e": "Grandvalira", "n": "Aigües Tortes", "d": "R", "l": 641, "h": 154, "a": 13.9, "p": 24.7, "m": 18}, {"e": "Grandvalira", "n": "Colibrí", "d": "R", "l": 664, "h": 139, "a": 12.1, "p": 21.4, "m": 20}, {"e": "Grandvalira", "n": "Corb", "d": "R", "l": 1033, "h": 300, "a": 16.9, "p": 30.3, "m": 25}, {"e": "Grandvalira", "n": "Cucut", "d": "R", "l": 544, "h": 125, "a": 13.3, "p": 23.6, "m": 27}, {"e": "Grandvalira", "n": "Diagonal", "d": "R", "l": 1165, "h": 226, "a": 11.2, "p": 19.8, "m": 22}, {"e": "Grandvalira", "n": "Directa I", "d": "R", "l": 2117, "h": 469, "a": 12.8, "p": 22.7, "m": 22}, {"e": "Grandvalira", "n": "Directa II", "d": "R", "l": 1024, "h": 233, "a": 13.2, "p": 23.4, "m": 18}, {"e": "Grandvalira", "n": "Duc", "d": "R", "l": 1331, "h": 225, "a": 9.7, "p": 17.2, "m": 22}, {"e": "Grandvalira", "n": "Enradort", "d": "R", "l": 1390, "h": 214, "a": 8.9, "p": 15.6, "m": 14}, {"e": "Grandvalira", "n": "Esparver", "d": "R", "l": 1555, "h": 391, "a": 14.6, "p": 26.0, "m": 21}, {"e": "Grandvalira", "n": "Fagina", "d": "R", "l": 491, "h": 135, "a": 16.0, "p": 28.6, "m": 22}, {"e": "Grandvalira", "n": "FIS (roja)", "d": "R", "l": 610, "h": 141, "a": 13.4, "p": 23.8, "m": 19}, {"e": "Grandvalira", "n": "Gavatxa", "d": "R", "l": 1464, "h": 301, "a": 11.9, "p": 21.0, "m": 19}, {"e": "Grandvalira", "n": "Gençana", "d": "R", "l": 606, "h": 88, "a": 8.3, "p": 14.7, "m": 12}, {"e": "Grandvalira", "n": "Grandalles", "d": "R", "l": 1798, "h": 399, "a": 12.8, "p": 22.8, "m": 21}, {"e": "Grandvalira", "n": "Grió", "d": "R", "l": 737, "h": 202, "a": 15.9, "p": 28.5, "m": 20}, {"e": "Grandvalira", "n": "Isard", "d": "R", "l": 1522, "h": 415, "a": 15.8, "p": 28.3, "m": 24}, {"e": "Grandvalira", "n": "La Concòrdia", "d": "R", "l": 381, "h": 64, "a": 9.7, "p": 17.0, "m": 16}, {"e": "Grandvalira", "n": "La Font", "d": "R", "l": 719, "h": 259, "a": 21.1, "p": 38.6, "m": 23}, {"e": "Grandvalira", "n": "La Pala", "d": "R", "l": 736, "h": 203, "a": 16.0, "p": 28.7, "m": 22}, {"e": "Grandvalira", "n": "Llac", "d": "R", "l": 1258, "h": 277, "a": 12.7, "p": 22.6, "m": 19}, {"e": "Grandvalira", "n": "Llebre", "d": "R", "l": 743, "h": 158, "a": 12.3, "p": 21.8, "m": 28}, {"e": "Grandvalira", "n": "Llop", "d": "R", "l": 1354, "h": 369, "a": 15.8, "p": 28.3, "m": 28}, {"e": "Grandvalira", "n": "Menera", "d": "R", "l": 1259, "h": 253, "a": 11.6, "p": 20.5, "m": 20}, {"e": "Grandvalira", "n": "Miquel Baró", "d": "R", "l": 1619, "h": 399, "a": 14.3, "p": 25.4, "m": 30}, {"e": "Grandvalira", "n": "Montmalús", "d": "R", "l": 1228, "h": 240, "a": 11.3, "p": 19.9, "m": 18}, {"e": "Grandvalira", "n": "Moretó", "d": "R", "l": 1447, "h": 397, "a": 15.9, "p": 28.5, "m": 25}, {"e": "Grandvalira", "n": "Mussol", "d": "R", "l": 902, "h": 254, "a": 16.4, "p": 29.3, "m": 24}, {"e": "Grandvalira", "n": "Obagot I", "d": "R", "l": 418, "h": 123, "a": 17.1, "p": 30.8, "m": 25}, {"e": "Grandvalira", "n": "Obagot II", "d": "R", "l": 446, "h": 134, "a": 17.5, "p": 31.5, "m": 30}, {"e": "Grandvalira", "n": "Obagot III", "d": "R", "l": 519, "h": 152, "a": 17.0, "p": 30.6, "m": 27}, {"e": "Grandvalira", "n": "Pala Central", "d": "R", "l": 729, "h": 155, "a": 12.3, "p": 21.8, "m": 18}, {"e": "Grandvalira", "n": "Pala Nova", "d": "R", "l": 1501, "h": 318, "a": 12.2, "p": 21.7, "m": 20}, {"e": "Grandvalira", "n": "Pardal", "d": "R", "l": 699, "h": 153, "a": 12.6, "p": 22.4, "m": 28}, {"e": "Grandvalira", "n": "Perdiu Blanca", "d": "R", "l": 722, "h": 188, "a": 15.1, "p": 27.0, "m": 21}, {"e": "Grandvalira", "n": "Pista Llarga", "d": "R", "l": 2095, "h": 493, "a": 13.6, "p": 24.2, "m": 23}, {"e": "Grandvalira", "n": "Pla de les Pedres", "d": "R", "l": 1282, "h": 317, "a": 14.3, "p": 25.5, "m": 22}, {"e": "Grandvalira", "n": "Riu Solanelles", "d": "R", "l": 1036, "h": 181, "a": 10.1, "p": 17.7, "m": 15}, {"e": "Grandvalira", "n": "Salvans", "d": "R", "l": 1052, "h": 308, "a": 17.0, "p": 30.6, "m": 28}, {"e": "Grandvalira", "n": "Seig", "d": "R", "l": 1016, "h": 249, "a": 14.2, "p": 25.3, "m": 22}, {"e": "Grandvalira", "n": "Serra de les Solanelles", "d": "R", "l": 1996, "h": 376, "a": 10.9, "p": 19.2, "m": 21}, {"e": "Grandvalira", "n": "Serrat de la Posa", "d": "R", "l": 583, "h": 154, "a": 15.3, "p": 27.4, "m": 19}, {"e": "Grandvalira", "n": "Serrat Pinós", "d": "R", "l": 1791, "h": 295, "a": 9.5, "p": 16.7, "m": 14}, {"e": "Grandvalira", "n": "Tamarro (roja)", "d": "R", "l": 1638, "h": 314, "a": 11.1, "p": 19.5, "m": 20}, {"e": "Grandvalira", "n": "Torrallardona", "d": "R", "l": 986, "h": 304, "a": 18.0, "p": 32.4, "m": 23}, {"e": "Grandvalira", "n": "Tritó", "d": "R", "l": 603, "h": 174, "a": 16.8, "p": 30.1, "m": 27}, {"e": "Grandvalira", "n": "Yokai", "d": "R", "l": 617, "h": 96, "a": 9.0, "p": 15.8, "m": 16}, {"e": "Grandvalira", "n": "Àliga", "d": "N", "l": 2868, "h": 772, "a": 15.6, "p": 27.9, "m": 26}, {"e": "Grandvalira", "n": "Antenes", "d": "N", "l": 588, "h": 184, "a": 18.2, "p": 32.9, "m": 25}, {"e": "Grandvalira", "n": "Avet", "d": "N", "l": 1451, "h": 447, "a": 17.9, "p": 32.4, "m": 29}, {"e": "Grandvalira", "n": "Cabirol", "d": "N", "l": 597, "h": 210, "a": 20.6, "p": 37.6, "m": 30}, {"e": "Grandvalira", "n": "Eslàlom", "d": "N", "l": 1428, "h": 439, "a": 17.9, "p": 32.3, "m": 29}, {"e": "Grandvalira", "n": "Estadi Francesc Viladomat", "d": "N", "l": 905, "h": 305, "a": 19.7, "p": 35.8, "m": 24}, {"e": "Grandvalira", "n": "Falcó", "d": "N", "l": 753, "h": 224, "a": 17.3, "p": 31.2, "m": 36}, {"e": "Grandvalira", "n": "FIS", "d": "N", "l": 590, "h": 194, "a": 19.2, "p": 34.8, "m": 25}, {"e": "Grandvalira", "n": "Gaig", "d": "N", "l": 1066, "h": 431, "a": 23.8, "p": 44.2, "m": 29}, {"e": "Grandvalira", "n": "Granota", "d": "N", "l": 1097, "h": 221, "a": 11.6, "p": 20.6, "m": 27}, {"e": "Grandvalira", "n": "Jordi Anglès", "d": "N", "l": 1050, "h": 305, "a": 16.9, "p": 30.4, "m": 28}, {"e": "Grandvalira", "n": "Mirador", "d": "N", "l": 1150, "h": 338, "a": 17.1, "p": 30.7, "m": 23}, {"e": "Grandvalira", "n": "Mufló", "d": "N", "l": 913, "h": 262, "a": 16.7, "p": 30.0, "m": 28}, {"e": "Grandvalira", "n": "Riberal", "d": "N", "l": 810, "h": 204, "a": 14.6, "p": 26.0, "m": 28}, {"e": "Grandvalira", "n": "Tamarro", "d": "N", "l": 311, "h": 131, "a": 24.9, "p": 46.4, "m": 26}, {"e": "Grandvalira", "n": "Taupes", "d": "N", "l": 450, "h": 167, "a": 21.8, "p": 40.0, "m": 30}, {"e": "Grandvalira", "n": "Trencalòs", "d": "N", "l": 800, "h": 195, "a": 14.1, "p": 25.1, "m": 25}, {"e": "Grandvalira", "n": "Tub del Bosc", "d": "N", "l": 543, "h": 170, "a": 18.2, "p": 33.0, "m": 29}, {"e": "Grandvalira", "n": "Voltor", "d": "N", "l": 563, "h": 211, "a": 22.0, "p": 40.4, "m": 29}];
+D.forEach((r,i)=>r.id="r"+i);
+const SC={"Covatilla":"--cov","Astún":"--ast","Candanchú":"--can","Grandvalira":"--gv"};
+const SN={"Covatilla":"La Covatilla","Astún":"Astún","Candanchú":"Candanchú","Grandvalira":"Grandvalira"};
+const DN={V:"Verde",A:"Azul",R:"Roja",N:"Negra",I:"Itinerario"};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>Math.round(n).toLocaleString("es-ES",{useGrouping:"always"});
+const dec=n=>String(n).replace(".",",");
+const get=(e,n)=>D.find(r=>r.e===e&&r.n===n);
+const hor=r=>Math.sqrt(r.l*r.l-r.h*r.h);
+const $=id=>document.getElementById(id);
+const legHTML=Object.keys(DN).map(k=>`<span><span class="dot" style="background:var(--${k})"></span>${DN[k]}</span>`).join("");
+
+/* ---------- datos de estación ---------- */
+const ST=[
+ {e:"Covatilla",min:1995,max:2369,km:20.5,pistas:"24 (3/8/13/0)",rem:"4 (1 telesilla)",nieve:"21 cañones · 2,8 km",dist:"~2 h",distH:2,lvl:"Debutante e intermedio"},
+ {e:"Astún",min:1658,max:2300,km:50,pistas:"57 (3/18/19/17)",rem:"16",nieve:"150 cañones · 14,5 km",dist:"~480 km · 5 h",distH:5,lvl:"Todos los niveles"},
+ {e:"Candanchú",min:1530,max:2400,km:50.5,pistas:"57 (12/14/19/12)",rem:"23",nieve:"134 cañones",dist:"~480 km · 5 h",distH:5,lvl:"Debutantes y expertos"},
+ {e:"Grandvalira",min:1710,max:2640,km:215,pistas:"142 (23/53/46/20)",rem:"74",nieve:"~126 km con cañones",dist:"~610 km · 6 h 30",distH:6.5,lvl:"Todos los niveles"}];
+$("cards").innerHTML=ST.map(s=>`<div class="card" style="--c:var(${SC[s.e]})"><h3>${SN[s.e]}</h3><dl><dt>Cotas</dt><dd>${fmt(s.min)} - ${fmt(s.max)} m</dd><dt>Km</dt><dd>${dec(s.km)} km</dd><dt>Pistas (V/A/R/N)</dt><dd>${s.pistas}</dd><dt>Remontes</dt><dd>${s.rem}</dd><dt>Nieve artificial</dt><dd>${s.nieve}</dd><dt>Desde Madrid</dt><dd>${s.dist}</dd><dt>Ideal para</dt><dd>${s.lvl}</dd></dl></div>`).join("");
+const B=[["Km esquiables",s=>s.km,v=>dec(v)+" km"],["Desnivel",s=>s.max-s.min,v=>fmt(v)+" m"],["Horas desde Madrid",s=>s.distH,v=>dec(v)+" h"]];
+$("bars").innerHTML=B.map(([t,f,lab])=>{const mx=Math.max(...ST.map(f));return `<div><h3>${t}</h3>`+ST.map(s=>`<div class="brow" style="--c:var(${SC[s.e]})"><span>${SN[s.e]}</span><b style="width:${f(s)/mx*78}%"><span>${lab(f(s))}</span></b></div>`).join("")+`</div>`}).join("");
+
+/* ---------- montañas del hero ---------- */
+function drawMtn(){const s=$("mtn"),W=s.clientWidth||800,H=s.clientHeight||300,lo=1400,hi=2700,y=a=>H-28-(a-lo)/(hi-lo)*(H-50);
+ let o="";[1600,2000,2400].forEach(a=>{o+=`<line x1="0" x2="${W}" y1="${y(a)}" y2="${y(a)}" stroke="#ffffff22"/><text x="0" y="${y(a)-4}" fill="#9fb6cc" font-size="11">${fmt(a)} m</text>`});
+ const tot=ST.reduce((a,s)=>a+Math.sqrt(s.km),0),gap=14,avail=W-60-gap*3;let x=56;
+ ST.forEach(s=>{const w=Math.sqrt(s.km)/tot*avail,c=css(SC[s.e]),cx=x+w/2;
+  o+=`<path d="M${x} ${H-28} L${x+w*0.12} ${y(s.min)} L${cx-w*0.12} ${y(s.max)+12} L${cx} ${y(s.max)} L${cx+w*0.1} ${y(s.max)+16} L${x+w*0.88} ${y(s.min)} L${x+w} ${H-28}Z" fill="${c}" opacity=".92"/>`;
+  o+=`<path d="M${cx-w*0.12} ${y(s.max)+12} L${cx} ${y(s.max)} L${cx+w*0.1} ${y(s.max)+16} L${cx+w*0.05} ${y(s.max)+30} L${cx-w*0.04} ${y(s.max)+22}Z" fill="#fff" opacity=".9"/>`;
+  o+=`<line x1="${x+w*0.12}" x2="${x+w*0.88}" y1="${y(s.min)}" y2="${y(s.min)}" stroke="#fff" stroke-dasharray="3 3" opacity=".6"/>`;
+  o+=`<text x="${cx}" y="${y(s.max)-10}" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">${SN[s.e]}</text><text x="${cx}" y="${H-8}" fill="#c9dbec" font-size="12" text-anchor="middle">${dec(s.km)} km · ${fmt(s.max-s.min)} m</text>`;x+=w+gap});
+ s.setAttribute("viewBox",`0 0 ${W} ${H}`);s.innerHTML=o}
+
+/* ---------- strip de pendientes ---------- */
+$("leg1").innerHTML=legHTML;
+function drawStrip(){const s=$("strip"),W=s.clientWidth||800,H=330,lw=W<560?96:130,mx=28,x=a=>lw+a/mx*(W-lw-16);
+ let o=`<rect x="${x(0)}" y="8" width="${x(14.2)-x(0)}" height="${H-40}" fill="${css("--cov")}" opacity=".12"/><text x="${x(14.2)-4}" y="22" font-size="12" text-anchor="end" fill="${css("--cov")}" font-weight="700">rango de La Covatilla</text>`;
+ for(let g=0;g<=mx;g+=5)o+=`<line x1="${x(g)}" x2="${x(g)}" y1="8" y2="${H-32}" stroke="${css("--line")}"/><text x="${x(g)}" y="${H-14}" font-size="12" fill="${css("--mut")}" text-anchor="middle">${g}°${g?` (${Math.round(Math.tan(g*Math.PI/180)*100)} %)`:""}</text>`;
+ const rows=Object.keys(SC),rh=(H-48)/rows.length;
+ rows.forEach((e,i)=>{const cy=16+rh*i+rh/2;o+=`<text x="0" y="${cy+4}" font-size="13.5" font-weight="700" fill="${css(SC[e])}">${SN[e]}</text>`;
+  D.filter(r=>r.e===e).forEach((r,j)=>{const jy=cy+((j*37)%11-5)*rh/30;o+=`<circle cx="${x(Math.min(r.a,mx))}" cy="${jy}" r="${W<560?4:5.5}" fill="${css("--"+r.d)}" stroke="${css("--bg")}" stroke-width="1.2"><title>${esc(r.n)} · ${dec(r.a)}°</title></circle>`})});
+ s.setAttribute("viewBox",`0 0 ${W} ${H}`);s.innerHTML=o}
+
+/* ---------- ranking ---------- */
+const RK=[["Covatilla","La Muchachina"],["Covatilla","Canchal Negro"],["Covatilla","El Cerrojo"],["Covatilla","Las Cimeras"],["Covatilla","El Canchalón (natural)"],["Covatilla","El Regajo de las Mulas"],["Covatilla","La Covatilla"],
+ ["Grandvalira","Gall de Bosc"],["Grandvalira","Portella"],["Grandvalira","Llac"],["Grandvalira","Pista Llarga"],["Grandvalira","Avet"],["Grandvalira","Gaig"],
+ ["Astún","Balsas"],["Astún","Sarrios"],["Astún","Anayet"],["Astún","La Raca"],["Astún","Olímpica"],
+ ["Candanchú","Pista Fácil"],["Candanchú","Rey Juan Carlos"],["Candanchú","Aludes"],["Candanchú","Standard"],["Candanchú","Tubo Tobazo"],["Candanchú","Crestas"]].map(x=>get(...x)).sort((a,b)=>a.a-b.a);
+$("rank").innerHTML=RK.map(r=>`<div class="rk ${r.e==="Covatilla"?"cov":""}" style="--c:var(--${r.d})"><div class="nm"><span class="dot" style="background:var(${SC[r.e]})"></span>${esc(r.n)}<i>${SN[r.e]}</i></div><div class="tr"><b style="width:${r.a/40*100}%"></b><s style="left:${r.m/40*100}%"></s><em style="left:calc(${r.m/40*100}% + 7px)">${dec(r.a)}° · máx. ${r.m}°</em></div></div>`).join("");
+
+/* ---------- perfil de pareja ---------- */
+function pairSVG(a,b,W,H,ex){const k=Math.min((W-30)/Math.max(hor(a),hor(b)),(H-26)/(Math.max(a.h,b.h)*ex));let o="";const ox=10,oy=12;
+ [b,a].forEach((r,i)=>{const x=ox+hor(r)*k,y=oy+r.h*ex*k,c=css(SC[r.e]);o+=`<line x1="${ox}" y1="${oy}" x2="${x}" y2="${y}" stroke="${c}" stroke-width="${i?4.5:3.5}" stroke-linecap="round" ${r.e==="Covatilla"?"":'stroke-dasharray="10 4"'}/><circle cx="${x}" cy="${y}" r="6" fill="${css("--"+r.d)}" stroke="${css("--panel")}" stroke-width="2"/>`});
+ return o+`<circle cx="${ox}" cy="${oy}" r="5" fill="${css("--ink")}"/>`}
+const PAIRS={
+"Astún":[["Debutantes I","Debutantes Manantiales","Zona de aprendizaje: las dos muy suaves."],["La Muchachina","Pradera","Largas y tendidas (7° de media); Pradera tiene un tramo de 22°."],["Canchal Negro","Balsas","Casi la misma pendiente media (9°) y longitud parecida."],["El Cerrojo","Águila","Azules largas de 9-10°; Águila esconde un muro de 26°."],["Las Cimeras","Toboganes","Misma pendiente media: 11°."],["La Covatilla","Anayet","Rojas de 1,1-1,3 km y 14° de media: casi gemelas."],["El Regajo de las Mulas","Narcisos","Rojas de 1,1-1,2 km; Narcisos un poco más inclinada."],["El Canchalón (natural)","Gamusino","Misma pendiente media (11°)."],["La Cardosa (natural)","La Raca","La más larga de cada una; La Raca cae casi 6 veces más."]],
+"Candanchú":[["Debutantes I","Debutantes II","Zona de debutantes a pie de pista, muy parecida."],["La Muchachina","Pista Fácil","Larga y suave: 7° de media las dos."],["Canchal Negro","Diagonal B12-Río","Azul corta de longitud parecida, algo más suave en Candanchú."],["El Cerrojo","Rey Juan Carlos","Azules largas: 10° frente a 11°."],["Las Cimeras","Rinconada","Azules de 11-12°; Rinconada llega a 23° en su tramo duro."],["La Covatilla","Aludes","Misma longitud y media parecida, pero el tramo duro de Aludes llega a 25° (16° en La Covatilla)."],["El Regajo de las Mulas","Sarrios","Rojas de 1,2-1,3 km; Sarrios cae más (15°, máx. 28°)."],["La Cardosa (natural)","Loma Verde (itinerario)","Largas y sin pisar; Loma Verde cae 6 veces más."]],
+"Grandvalira":[["Debutantes I","Kid's Forest","Zonas de aprendizaje de pendiente similar."],["La Muchachina","Pista Escola","Verdes de casi 2 km y 6-7° de media."],["La Muchachina","Gall de Bosc","Misma pendiente que La Muchachina, pero 7,7 km de bajada."],["Canchal Negro","Cadernera","Azules cortas casi idénticas (9°)."],["Las Serenitas","Bosquet","Misma longitud (546-547 m) y pendiente (9°)."],["El Cerrojo","Portella","Azules de 1,3-1,5 km y 10° de media."],["Las Cimeras","Oreneta","Misma pendiente media: 11°."],["La Covatilla","Llac","Rojas de 1,3 km y 13° de media."],["El Regajo de las Mulas","Seig","Rojas de 1-1,2 km y 13-14°."],["El Canchalón (natural)","Menera","Rojas de 1,2 km y 11-12° de media."]]};
+let ptab="Astún";
+function drawPairs(){$("ptabs").innerHTML=Object.keys(PAIRS).map(e=>`<button role="tab" aria-selected="${e===ptab}" data-e="${e}" style="--c:var(${SC[e]})">La Covatilla vs ${SN[e]}</button>`).join("");
+ const W=Math.max(280,($("pairs").clientWidth>760?($("pairs").clientWidth-14)/2:$("pairs").clientWidth)-28);
+ $("pairs").innerHTML=PAIRS[ptab].map(([a,b,t])=>{const A=get("Covatilla",a),Bb=get(ptab,b);return `<div class="pair"><div class="hd">${[A,Bb].map(r=>`<div><b style="color:var(${SC[r.e]})"><span class="dot" style="background:var(--${r.d})"></span>${esc(r.n)}</b><span>${fmt(r.l)} m · ${fmt(r.h)} m de desnivel · ${dec(r.a)}° (máx. ${r.m}°)</span></div>`).join("")}</div><svg viewBox="0 0 ${W} 120">${pairSVG(A,Bb,W,120,2)}</svg><p>${t}</p></div>`}).join("")}
+$("ptabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){ptab=b.dataset.e;drawPairs()}});
+
+/* ---------- negras ---------- */
+const BL=[["Covatilla","La Covatilla"],["Astún","Olímpica"],["Astún","Somport"],["Candanchú","Crestas"],["Candanchú","Carabineros"],["Grandvalira","Avet"],["Grandvalira","Àliga"],["Grandvalira","Gaig"]].map(x=>get(...x));
+function fan(svg,runs,ex){const W=svg.clientWidth||800,H=svg.clientHeight||340,narrow=W<600,lw=narrow?0:270,R=Math.min(W-lw-40,(H-40)*1.6),ox=20,oy=24;let o=`<line x1="${ox}" y1="${oy}" x2="${ox+R+10}" y2="${oy}" stroke="${css("--line")}" stroke-dasharray="4 4"/>`;
+ [10,20,30].forEach(g=>{const t=Math.atan(ex*Math.tan(g*Math.PI/180));o+=`<line x1="${ox}" y1="${oy}" x2="${ox+R*Math.cos(t)}" y2="${oy+R*Math.sin(t)}" stroke="${css("--line")}"/><text x="${ox+R*Math.cos(t)+4}" y="${oy+R*Math.sin(t)+4}" font-size="12" fill="${css("--mut")}">${g}°</text>`});
+ const pts=runs.map(r=>{const t=Math.atan(ex*Math.tan(r.a*Math.PI/180));let x=ox+R*Math.cos(t),y=oy+R*Math.sin(t);if(y>H-14){const s=(H-14-oy)/(y-oy);x=ox+(x-ox)*s;y=H-14}return{r,x,y}});
+ pts.forEach(({r,x,y})=>{o+=`<line x1="${ox}" y1="${oy}" x2="${x}" y2="${y}" stroke="${css(SC[r.e])}" stroke-width="${r.e==="Covatilla"?5:3}" stroke-linecap="round" ${r.e==="Covatilla"?"":'stroke-dasharray="10 4"'}/><circle cx="${x}" cy="${y}" r="6" fill="${css("--"+r.d)}" stroke="${css("--panel")}" stroke-width="2"/>`});
+ if(!narrow){let last=-99;pts.slice().sort((a,b)=>a.y-b.y).forEach(p=>{let y=Math.max(p.y,last+(H-30)/runs.length*.95);last=y;const lx=W-lw+10;o+=`<line x1="${p.x+8}" y1="${p.y}" x2="${lx-4}" y2="${y}" stroke="${css("--line")}"/><text x="${lx}" y="${y+4}" font-size="13" fill="${css(SC[p.r.e])}" font-weight="${p.r.e==="Covatilla"?700:500}">${esc(p.r.n)} · ${dec(p.r.a)}°</text>`})}
+ else o+=`<text x="${ox}" y="${H-4}" font-size="11" fill="${css("--mut")}">Toca el comparador para ver los nombres</text>`;
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=o+`<text x="${W-8}" y="${oy-8}" text-anchor="end" font-size="11.5" fill="${css("--mut")}">misma longitud · ángulo exagerado x${ex}</text>`}
+$("blk").innerHTML=["Astún","Candanchú","Grandvalira"].map(e=>`<div><h3 style="color:var(${SC[e]})">Negras más empinadas de ${SN[e]}</h3><ol>`+D.filter(r=>r.e===e&&r.d==="N").sort((a,b)=>b.a-a.a).slice(0,5).map(r=>`<li><b>${esc(r.n)}</b>: ${dec(r.a)}° de media, ${r.m}° en su tramo más duro · ${fmt(r.l)} m</li>`).join("")+`</ol></div>`).join("")+
+ `<div><h3 style="color:var(--cov)">Lo más duro de La Covatilla</h3><ol>`+D.filter(r=>r.e==="Covatilla").sort((a,b)=>b.a-a.a).slice(0,5).map(r=>`<li><b>${esc(r.n)}</b>: ${dec(r.a)}°, máx. ${r.m}° · ${fmt(r.l)} m</li>`).join("")+`</ol></div>`;
+
+/* ---------- comparador ---------- */
+const PRE=[["La Covatilla vs azules del Pirineo",[["Covatilla","El Cerrojo"],["Covatilla","La Covatilla"],["Astún","Sarrios"],["Candanchú","Rey Juan Carlos"],["Grandvalira","Portella"]]],
+ ["Debutantes",[["Covatilla","Debutantes I"],["Astún","Prado Blanco"],["Candanchú","Debutantes II"],["Grandvalira","Kid's Forest"]]],
+ ["Rojas de las cuatro",[["Covatilla","La Covatilla"],["Astún","Anayet"],["Candanchú","Aludes"],["Grandvalira","Llac"],["Grandvalira","Pista Llarga"]]],
+ ["Lo más duro vs las negras",[["Covatilla","El Regajo de las Mulas"],["Astún","Olímpica"],["Candanchú","Crestas"],["Grandvalira","Avet"],["Grandvalira","Àliga"]]],
+ ["Las más largas",[["Covatilla","La Muchachina"],["Astún","La Raca"],["Candanchú","Loma Verde (itinerario)"],["Grandvalira","Gall de Bosc"],["Grandvalira","Esquirol"]]]];
+let sel=new Set(),mode="real",ex=2,fs=new Set(Object.keys(SC)),fd=new Set(Object.keys(DN)),q="";
+$("pre").innerHTML=PRE.map((p,i)=>`<button data-i="${i}">${p[0]}</button>`).join("");
+$("fst").innerHTML=Object.keys(SC).map(e=>`<button data-e="${e}" aria-pressed="true"><span class="dot" style="background:var(${SC[e]})"></span>${SN[e]}</button>`).join("");
+$("fdf").innerHTML=Object.keys(DN).map(d=>`<button data-d="${d}" aria-pressed="true"><span class="dot" style="background:var(--${d})"></span>${DN[d]}</button>`).join("");
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function drawList(){const rs=D.filter(r=>fs.has(r.e)&&fd.has(r.d)&&(!q||norm(r.n).includes(q)));
+ $("list").innerHTML=rs.map(r=>`<label><span class="st" style="background:var(${SC[r.e]})"></span><input type="checkbox" data-id="${r.id}" ${sel.has(r.id)?"checked":""}><span class="dot" style="background:var(--${r.d})"></span>${esc(r.n)}<small>${dec(r.a)}° · ${fmt(r.l)} m</small></label>`).join("")||`<p class="small" style="padding:10px">Ninguna pista con ese filtro.</p>`;
+ $("nsel").textContent=sel.size}
+$("list").addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;e.target.checked?sel.add(id):sel.delete(id);$("nsel").textContent=sel.size;draw();save()});
+$("fst").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.e;fs.has(k)?fs.delete(k):fs.add(k);b.ariaPressed=String(fs.has(k));drawList()});
+$("fdf").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.d;fd.has(k)?fd.delete(k):fd.add(k);b.ariaPressed=String(fd.has(k));drawList()});
+$("q").addEventListener("input",e=>{q=norm(e.target.value.trim());drawList()});
+$("pre").addEventListener("click",e=>{const b=e.target.closest("button");if(b){sel=new Set(PRE[b.dataset.i][1].map(x=>get(...x).id));drawList();draw();save()}});
+$("clr").onclick=()=>{sel.clear();drawList();draw();save()};
+$("tbl").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(b){sel.delete(b.dataset.id);drawList();draw();save()}});
+const mR=$("mReal"),mA=$("mAng"),exI=$("ex");
+mR.onclick=()=>{mode="real";mR.ariaPressed="true";mA.ariaPressed="false";draw();save()};
+mA.onclick=()=>{mode="ang";mA.ariaPressed="true";mR.ariaPressed="false";draw();save()};
+exI.oninput=()=>{ex=+exI.value;$("exv").textContent=dec(ex);draw();save()};
+function draw(){const svg=$("svg"),W=svg.clientWidth||700,H=svg.clientHeight||420,rs=D.filter(r=>sel.has(r.id)).sort((a,b)=>a.a-b.a);
+ const narrow=W<560,lw=narrow?0:240,ox=24,oy=36,aw=W-lw-48,ah=H-oy-34;let o="";
+ if(!rs.length){svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="${css("--mut")}" font-size="15">Marca pistas en la lista o usa una comparación rápida</text>`;fillT(rs);return}
+ let k;if(mode==="real"){const mh=Math.max(...rs.map(hor)),md=Math.max(...rs.map(r=>r.h*ex));k=Math.min(aw/mh,ah/md)}
+ const R=Math.min(aw,ah*2.2);
+ const pts=rs.map(r=>{let x,y;if(mode==="real"){x=ox+hor(r)*k;y=oy+r.h*ex*k}else{const t=Math.atan(ex*Math.tan(r.a*Math.PI/180));x=ox+R*Math.cos(t);y=oy+R*Math.sin(t);if(y>oy+ah){const s=ah/(y-oy);x=ox+(x-ox)*s;y=oy+ah}}return{r,x,y}});
+ o+=`<line x1="${ox}" y1="${oy}" x2="${ox+aw}" y2="${oy}" stroke="${css("--line")}" stroke-dasharray="4 4"/><text x="${ox+aw}" y="${oy-8}" text-anchor="end" font-size="12" fill="${css("--mut")}">horizontal</text>`;
+ if(mode==="real"){const s=[100,250,500,1000,2000].find(v=>v*k>60)||2000;o+=`<line x1="${ox}" y1="${H-12}" x2="${ox+s*k}" y2="${H-12}" stroke="${css("--mut")}" stroke-width="2"/><text x="${ox+s*k+6}" y="${H-8}" font-size="12" fill="${css("--mut")}">${fmt(s)} m · relieve x${dec(ex)}</text>`}
+ else o+=`<text x="${ox}" y="${H-8}" font-size="12" fill="${css("--mut")}">Misma longitud · ángulo exagerado x${dec(ex)}</text>`;
+ pts.forEach(({r,x,y})=>{const c=css(SC[r.e]),cov=r.e==="Covatilla";o+=`<line x1="${ox}" y1="${oy}" x2="${x}" y2="${y}" stroke="${c}" stroke-width="${cov?4.5:3.2}" ${cov?"":'stroke-dasharray="10 4"'} stroke-linecap="round"><title>${esc(r.n)}</title></line><circle cx="${x}" cy="${y}" r="6" fill="${css("--"+r.d)}" stroke="${css("--panel")}" stroke-width="2"/>`});
+ if(!narrow){let last=-99;const gap=Math.min(32,(H-20)/rs.length);const pos=pts.slice().sort((a,b)=>a.y-b.y).map(p=>{const y=Math.max(p.y,last+gap);last=y;return{p,y}});const sh=Math.max(0,last-(H-22));
+  pos.forEach(({p,y})=>{y-=sh;const lx=W-lw+10;o+=`<line x1="${p.x+8}" y1="${p.y}" x2="${lx-4}" y2="${y}" stroke="${css("--line")}"/><text x="${lx}" y="${y-1}" font-size="13" font-weight="700" fill="${css(SC[p.r.e])}">${esc(p.r.n)}</text><text x="${lx}" y="${y+13}" font-size="11.5" fill="${css("--mut")}">${SN[p.r.e]} · ${fmt(p.r.l)} m · ${dec(p.r.a)}°</text>`})}
+ o+=`<circle cx="${ox}" cy="${oy}" r="5" fill="${css("--ink")}"/>`;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=o;fillT(rs)}
+function fillT(rs){document.querySelector("#tbl tbody").innerHTML=rs.map(r=>`<tr><td><span class="dot" style="background:var(--${r.d})"></span>${esc(r.n)}</td><td style="color:var(${SC[r.e]});font-weight:700">${SN[r.e]}</td><td>${fmt(r.l)} m</td><td>${fmt(r.h)} m</td><td>${dec(r.a)}° (${dec(r.p)} %)</td><td>${r.m}°</td><td><button data-id="${r.id}" aria-label="Quitar ${esc(r.n)}">×</button></td></tr>`).join("")}
+function save(){try{localStorage.setItem("cmp-pistas",JSON.stringify({sel:[...sel],mode,ex}))}catch(e){}}
+function start(){let s=null;try{s=JSON.parse(localStorage.getItem("cmp-pistas"))}catch(e){}
+ if(s&&Array.isArray(s.sel)){sel=new Set(s.sel.filter(id=>D.some(r=>r.id===id)));mode=s.mode==="ang"?"ang":"real";ex=+s.ex||2}else sel=new Set(PRE[0][1].map(x=>get(...x).id));
+ exI.value=ex;$("exv").textContent=dec(ex);mR.ariaPressed=String(mode==="real");mA.ariaPressed=String(mode!=="real");drawList();draw()}
+
+function all(){drawMtn();drawStrip();drawPairs();fan($("blacksvg"),BL,1.6);draw()}
+start();all();
+const ro=new ResizeObserver(()=>all());ro.observe(document.body);
+new MutationObserver(all).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+addEventListener("claude:export",e=>e.detail.setRows("#tbl",D.filter(r=>sel.has(r.id)).map(r=>({Pista:r.n,"Estación":SN[r.e],Dificultad:DN[r.d],Longitud:r.l+" m",Desnivel:r.h+" m",Media:r.a+"°","Tramo más duro":r.m+"°"}))));
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body></html>
