@@ -140,6 +140,28 @@ a.tile:hover{outline:2px solid var(--c)}
 #st .tb i{display:block;height:10px;border-radius:3px;background:var(--c)}
 #st small{color:var(--mut);display:block;font-size:12.5px}
 .pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12.5px;font-weight:700;color:#fff;background:var(--c);white-space:nowrap}
+
+.fbox{background:var(--panel);border-radius:16px;padding:14px 16px;margin:0 0 16px;display:grid;gap:10px}
+.frow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.frow .flt2{margin:0}
+.fl{font-size:13px;color:var(--mut);min-width:4.5em}
+#fq{flex:1 1 220px;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-height:44px;max-width:420px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px 22px}
+.rng{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 8px}
+.rng b{font-size:14px}
+.rng input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--navy);min-height:32px}
+.chk{display:flex;align-items:center;gap:8px;font-size:14.5px;min-height:40px;cursor:pointer}
+.chk input{width:18px;height:18px;accent-color:var(--navy)}
+.fbox summary{cursor:pointer;font-weight:700;font-size:16px;min-height:40px;display:flex;align-items:center;gap:8px;list-style:none}
+.fbox summary::-webkit-details-marker{display:none}
+.fbox summary::before{content:"▸";transition:transform .2s}.fbox[open] summary::before{transform:rotate(90deg)}
+.fbox summary span{background:var(--navy);color:#fff;border-radius:999px;font-size:12.5px;padding:2px 9px}
+.fbox[open]{display:grid}
+.fres2{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 12px}
+.fres2 b{font-size:15px;margin-inline-end:auto}
+.sortl{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut)}
+#fo{font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
+.flt2 button .dot{margin-inline-end:4px}
 .sim{color:var(--cov);font-weight:700}
 
 @media(max-width:700px){#st thead{display:none}#st,#st tbody{display:block}#st tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;padding:12px;margin-bottom:10px;background:var(--panel);border-radius:12px}
@@ -148,8 +170,21 @@ a.tile:hover{outline:2px solid var(--c)}
 </style>
 <section id="estaciones"><div class="wrap">
 <h2>Todas las estaciones, de la más cercana a la más lejana</h2>
-<p class="lead">Pulsa en las cabeceras para ordenar. «Día de esquí» suma el forfait de adulto y la gasolina de ida y vuelta desde Salamanca (unos 0,11 €/km). La pendiente media en naranja indica que es parecida a la de La Covatilla (10°).</p>
-<div class="flt2" id="zf"></div>
+<p class="lead">Filtra por zona, estado, nivel, tiempo, precio o tamaño, y ordena con el desplegable o pulsando las cabeceras. «Día de esquí» suma el forfait de adulto y la gasolina de ida y vuelta desde Salamanca (unos 0,11 €/km). La pendiente media en naranja indica que es parecida a la de La Covatilla (10°).</p>
+<details class="fbox" id="fbox" open><summary id="fsum">Filtrar estaciones</summary>
+<div class="frow"><label class="fl" for="fq">Buscar</label><input id="fq" type="search" placeholder="Nombre de la estación…" autocomplete="off"></div>
+<div class="frow"><span class="fl">Zona</span><div class="flt2" id="zf"></div></div>
+<div class="frow"><span class="fl">Hoy</span><div class="flt2" id="fe"></div></div>
+<div class="frow"><span class="fl">Nivel</span><div class="flt2" id="fn"></div></div>
+<div class="fgrid">
+<label class="rng" for="ft"><span class="fl">Tiempo desde Salamanca</span><b id="ftv"></b><input id="ft" type="range" min="60" max="540" step="30"></label>
+<label class="rng" for="ff"><span class="fl">Forfait máximo</span><b id="ffv"></b><input id="ff" type="range" min="20" max="75" step="5"></label>
+<label class="rng" for="fk"><span class="fl">Km de pistas mínimos</span><b id="fkv"></b><input id="fk" type="range" min="0" max="150" step="5"></label>
+</div>
+<div class="frow"><label class="chk"><input type="checkbox" id="fs"> Pendiente media parecida a La Covatilla (9-11°)</label><label class="chk"><input type="checkbox" id="fp"> Solo con precio publicado</label></div>
+</details>
+<div class="fres2"><b id="fcount"></b><label class="sortl" for="fo">Ordenar por <select id="fo"><option value="t">Más cerca de Salamanca</option><option value="km">Más km de pistas</option><option value="ffn">Forfait más barato</option><option value="dia">Día de esquí más barato</option><option value="cmax">Cota más alta</option><option value="pe">Pendiente más suave</option><option value="n">Nombre (A-Z)</option></select></label><button class="clr" id="freset" type="button">Quitar filtros</button></div>
+<p class="small" id="fempty" hidden>Ninguna estación cumple esos filtros. Prueba a quitar alguno.</p>
 <div class="scroll"><table id="st"><thead><tr>
 <th><button data-k="n">Estación</button></th><th><button data-k="t" data-on>Desde Salamanca</button></th><th>Hoy</th><th><button data-k="km">Km de pistas</button></th><th><button data-k="cmax">Cotas</button></th><th><button data-k="pe">Pendiente media</button></th><th>Nivel</th><th><button data-k="ffn">Forfait día</button></th><th><button data-k="dia">Día de esquí</button></th></tr></thead><tbody></tbody></table></div>
 <p class="small">Distancias y tiempos aproximados (salvo La Covatilla, 83 km y 1 h). Forfait de adulto en temporada alta 2026-27 donde está publicado; «—» = consulta la web de la estación.</p>
@@ -320,6 +355,7 @@ const band=t=>t<=90?["#d9822b","Menos de 1 h 30"]:t<=150?["#f2c14e","1 h 30 a 2 
 const get=(e,n)=>D.find(r=>r.e===e&&r.n===n);
 const hor=r=>Math.sqrt(r.l*r.l-r.h*r.h);
 const FUEL=0.11;
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 S.forEach(s=>{s.ffn=typeof s.ff==="number"?s.ff:(typeof s.ff==="string"?+s.ff.split("-")[0]:null);s.dia=s.ffn!=null&&s.t<=240?Math.round(s.ffn+2*s.dkm*FUEL):null});
 
 /* ---------- mapa ---------- */
@@ -344,12 +380,44 @@ $("status").innerHTML=S.slice().sort((a,b)=>a.t-b.t).map(s=>`<div style="--c:${S
 
 /* ---------- tabla de estaciones ---------- */
 const ZONES=["Todas","Sistema Central","Cordillera Cantábrica","Sistema Ibérico","Sierra Nevada","Pirineo aragonés","Pirineo catalán","Andorra"];
-let zsel="Todas",sk="t",sd=1;
-$("zf").innerHTML=ZONES.map(z=>`<button data-z="${z}" aria-pressed="${z===zsel}">${z}</button>`).join("");
-$("zf").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;zsel=b.dataset.z;[...$("zf").children].forEach(x=>x.ariaPressed=String(x.dataset.z===zsel));drawTable()});
-document.querySelector("#st thead").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(!b)return;const k=b.dataset.k;sd=sk===k?-sd:(k==="km"||k==="cmax"?-1:1);sk=k;document.querySelectorAll("#st th button").forEach(x=>x.toggleAttribute("data-on",x===b));drawTable()});
-function drawTable(){const mt=Math.max(...S.map(s=>s.t));const rows=S.filter(s=>zsel==="Todas"||s.z===zsel).sort((a,b)=>{const x=a[sk],y=b[sk];if(x==null)return 1;if(y==null)return -1;return (typeof x==="string"?x.localeCompare(y):x-y)*sd});
- document.querySelector("#st tbody").innerHTML=rows.map(s=>{const c=band(s.t)[0];return `<tr id="row-${s.id.replace(/\W+/g,"-")}"><td class="n">${esc(s.n)}<small>${esc(s.z)}</small></td><td data-l="Desde Salamanca"><div class="tb" style="--c:${c}"><i style="width:${s.t/mt*90}px"></i>${hm(s.t)}</div><small>${s.ver?"":"~"}${fmt(s.dkm)} km</small></td><td data-l="Hoy"><span class="pill" style="--c:${STC[s.st]}">${s.st==="abierta"?dec(s.ko)+" km":s.st==="turistico"?"Turístico":s.st==="sinservicio"?"Sin servicio":"Cerrada"}</span></td><td data-l="Km de pistas">${dec(s.km)} km<small>${s.pi?s.pi+" pistas":""}</small></td><td data-l="Cotas">${fmt(s.cmin)}-${fmt(s.cmax)} m</td><td data-l="Pendiente media">${s.pe!=null?`<span class="${Math.abs(s.pe-10)<=1?"sim":""}">${s.pe}°</span>`:"—"}</td><td data-l="Nivel">${esc(s.niv)}</td><td data-l="Forfait día">${s.ff!=null?dec(s.ff)+" €":"—"}</td><td data-l="Día de esquí">${s.dia!=null?"~"+s.dia+" €":"—"}</td></tr>`}).join("")}
+const ESTF=[["todas","Todas"],["abierta","Abiertas"],["cerrada","Cerradas"]];
+const NIV=["Todos","Ideal para empezar","Medio","Medio-alto","Todos los niveles"];
+const F0={q:"",z:"Todas",e:"todas",n:"Todos",t:540,f:75,k:0,s:false,p:false};
+let F={...F0},sk="t",sd=1;
+try{const g=JSON.parse(localStorage.getItem("filtros-estaciones"));if(g&&typeof g==="object")F={...F0,...g}}catch(e){}
+let zsel=F.z;
+const chips=(id,arr,key)=>{$(id).innerHTML=arr.map(([v,l,c])=>`<button type="button" data-v="${esc(v)}" aria-pressed="${F[key]===v}">${c?`<span class="dot" style="background:${c}"></span>`:""}${esc(l)}</button>`).join("")};
+chips("zf",ZONES.map(z=>[z,z]),"z");
+chips("fe",ESTF.map(([v,l])=>[v,l,v==="abierta"?"#2e9e4f":v==="cerrada"?"#8a96a3":""]),"e");
+chips("fn",NIV.map(n=>[n,n]),"n");
+const setF=(k,v)=>{F[k]=v;if(k==="z")zsel=v;try{localStorage.setItem("filtros-estaciones",JSON.stringify(F))}catch(e){}drawTable()};
+[["zf","z"],["fe","e"],["fn","n"]].forEach(([id,k])=>$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;[...$(id).children].forEach(x=>x.ariaPressed=String(x===b));setF(k,b.dataset.v)}));
+$("fq").value=F.q;$("ft").value=F.t;$("ff").value=F.f;$("fk").value=F.k;$("fs").checked=F.s;$("fp").checked=F.p;
+$("fq").addEventListener("input",e=>setF("q",e.target.value));
+[["ft","t"],["ff","f"],["fk","k"]].forEach(([id,k])=>$(id).addEventListener("input",e=>setF(k,+e.target.value)));
+[["fs","s"],["fp","p"]].forEach(([id,k])=>$(id).addEventListener("change",e=>setF(k,e.target.checked)));
+$("freset").onclick=()=>{F={...F0};zsel="Todas";$("fq").value="";$("ft").value=F.t;$("ff").value=F.f;$("fk").value=F.k;$("fs").checked=false;$("fp").checked=false;
+ [["zf","z"],["fe","e"],["fn","n"]].forEach(([id,k])=>[...$(id).children].forEach(x=>x.ariaPressed=String(x.dataset.v===F[k])));setF("q","")};
+const DESC={km:1,cmax:1};
+const setSort=(k,flip)=>{sd=flip&&sk===k?-sd:(DESC[k]?-1:1);sk=k;document.querySelectorAll("#st th button").forEach(x=>x.toggleAttribute("data-on",x.dataset.k===k));if($("fo").querySelector(`option[value="${k}"]`))$("fo").value=k;drawTable()};
+document.querySelector("#st thead").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b)setSort(b.dataset.k,true)});
+$("fo").addEventListener("change",e=>setSort(e.target.value,false));
+if(matchMedia("(max-width:700px)").matches)$("fbox").open=false;
+const pasa=s=>{const q=norm(F.q.trim());
+ if(q&&!norm(s.n+" "+s.z).includes(q))return false;
+ if(F.z!=="Todas"&&s.z!==F.z)return false;
+ if(F.e==="abierta"&&s.st!=="abierta")return false;
+ if(F.e==="cerrada"&&s.st==="abierta")return false;
+ if(F.n!=="Todos"&&s.niv!==F.n)return false;
+ if(F.t<540&&s.t>F.t)return false;
+ if(F.f<75&&(s.ffn==null||s.ffn>F.f))return false;
+ if(F.p&&s.ff==null)return false;
+ if(F.k>0&&s.km<F.k)return false;
+ if(F.s&&(s.pe==null||Math.abs(s.pe-10)>1))return false;
+ return true};
+function drawTable(){$("ftv").textContent=F.t>=540?"Sin límite":"Hasta "+hm(F.t);$("ffv").textContent=F.f>=75?"Sin límite":"Hasta "+F.f+" €";$("fkv").textContent=F.k?"Desde "+F.k+" km":"Cualquiera";
+ const mt=Math.max(...S.map(s=>s.t));const rows=S.filter(pasa).sort((a,b)=>{const x=a[sk],y=b[sk];if(x==null)return 1;if(y==null)return -1;return (typeof x==="string"?x.localeCompare(y):x-y)*sd});
+ document.querySelector("#st tbody").innerHTML=rows.map(s=>{const c=band(s.t)[0];return `<tr id="row-${s.id.replace(/\W+/g,"-")}"><td class="n">${esc(s.n)}<small>${esc(s.z)}</small></td><td data-l="Desde Salamanca"><div class="tb" style="--c:${c}"><i style="width:${s.t/mt*90}px"></i>${hm(s.t)}</div><small>${s.ver?"":"~"}${fmt(s.dkm)} km</small></td><td data-l="Hoy"><span class="pill" style="--c:${STC[s.st]}">${s.st==="abierta"?dec(s.ko)+" km":s.st==="turistico"?"Turístico":s.st==="sinservicio"?"Sin servicio":"Cerrada"}</span></td><td data-l="Km de pistas">${dec(s.km)} km<small>${s.pi?s.pi+" pistas":""}</small></td><td data-l="Cotas">${fmt(s.cmin)}-${fmt(s.cmax)} m</td><td data-l="Pendiente media">${s.pe!=null?`<span class="${Math.abs(s.pe-10)<=1?"sim":""}">${s.pe}°</span>`:"—"}</td><td data-l="Nivel">${esc(s.niv)}</td><td data-l="Forfait día">${s.ff!=null?dec(s.ff)+" €":"—"}</td><td data-l="Día de esquí">${s.dia!=null?"~"+s.dia+" €":"—"}</td></tr>`}).join("");const nf=Object.keys(F0).filter(k=>F[k]!==F0[k]).length;$("fcount").textContent=`Mostrando ${rows.length} de ${S.length} estaciones`+(nf?` · ${nf} filtro${nf>1?"s":""} activo${nf>1?"s":""}`:"");$("freset").hidden=!nf;$("fsum").innerHTML="Filtrar estaciones"+(nf?` <span>${nf} activo${nf>1?"s":""}</span>`:"");$("fempty").hidden=rows.length>0}
 
 /* ---------- planes ---------- */
 const PL=[["Un día, con vuelta a casa","#d9822b","Menos de 2 h 30 de coche",[["Covatilla","La más cercana y la más barata de España. Pistas anchas y suaves, ideal para aprender o rodar."],["Valdesquí","La mejor opción de Madrid: más pistas azules y más ambiente. Fines de semana muy llenos."],["La Pinilla","Más empinada que La Covatilla (16° de media): rojas cortas y con chicha."],["Navacerrada","Muy pequeña; compruebe antes que abre."]]],
@@ -408,7 +476,6 @@ let sel=new Set(),mode="real",ex=2,fs=new Set(RST),fd=new Set(Object.keys(DN)),q
 $("pre").innerHTML=PRE.map((p,i)=>`<button data-i="${i}">${p[0]}</button>`).join("");
 $("fst").innerHTML=RST.map(e=>`<button data-e="${e}" aria-pressed="true"><span class="dot" style="background:${SC[e]}"></span>${esc(SN(e))}</button>`).join("");
 $("fdf").innerHTML=Object.keys(DN).map(d=>`<button data-d="${d}" aria-pressed="true"><span class="dot" style="background:var(--${d})"></span>${DN[d]}</button>`).join("");
-const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function drawList(){const rs=D.filter(r=>fs.has(r.e)&&fd.has(r.d)&&(!q||norm(r.n+" "+SN(r.e)).includes(q)));
  $("list").innerHTML=rs.map(r=>`<label><span class="st" style="background:${SC[r.e]}"></span><input type="checkbox" data-id="${r.id}" ${sel.has(r.id)?"checked":""}><span class="dot" style="background:var(--${r.d})"></span>${esc(r.n)}<small>${esc(SN(r.e))} · ${dec(r.a)}°</small></label>`).join("")||`<p class="small" style="padding:10px">Ninguna pista con ese filtro.</p>`;$("nsel").textContent=sel.size}
 $("list").addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;e.target.checked?sel.add(id):sel.delete(id);$("nsel").textContent=sel.size;draw();save()});
@@ -485,7 +552,7 @@ addEventListener("claude:export",e=>{e.detail.setRows("#st",S.map(s=>({"Estació
  const cheap=S.filter(s=>s.dia!=null).sort((a,b)=>a.dia-b.dia).slice(0,4).map(s=>`<button class="li" data-id="${esc(s.id)}"><b>${esc(SN(s.id))}</b><span>~${s.dia} € el día · ${hm(s.t)}</span></button>`);
  $("notes").innerHTML=(notes.length?`<div class="small" style="margin-bottom:2px">Avisos del parte</div>`+notes.join(""):"")+`<div class="small" style="margin:10px 0 2px">Día de esquí más barato (forfait + gasolina)</div>`+cheap.join("");
  $("rupd").innerHTML=$("updbox").innerHTML;$("rupd").style.cssText+=$("updbox").style.cssText;
- const go=id=>{zsel="Todas";[...$("zf").children].forEach(x=>x.ariaPressed=String(x.dataset.z==="Todas"));drawTable();const r=$("row-"+id.replace(/\W+/g,"-"));if(r){r.scrollIntoView({behavior:"smooth",block:"center"});r.classList.remove("flash");void r.offsetWidth;r.classList.add("flash")}};
+ const go=id=>{if(!$("row-"+id.replace(/\W+/g,"-")))$("freset").click();const r=$("row-"+id.replace(/\W+/g,"-"));if(r){r.scrollIntoView({behavior:"smooth",block:"center"});r.classList.remove("flash");void r.offsetWidth;r.classList.add("flash")}};
  $("resumen").addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)go(b.dataset.id)});
  $("status").addEventListener("click",e=>{const d=e.target.closest("[data-id]");if(d)go(d.dataset.id)});}
 
