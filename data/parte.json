@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-20",
-  "actualizado_en": "2026-12-20T13:49:00+01:00",
-  "actualizado_por": "manual",
+  "fecha": "2026-12-22",
+  "actualizado_en": "2026-12-23T08:44:29+01:00",
+  "actualizado_por": "claude-code",
   "fuente": "https://www.infonieve.es/parte-de-nieve/",
   "estaciones": {
     "Covatilla": {
-      "estado": "turistico",
+      "estado": "cerrada",
       "km_abiertos": null,
       "espesor_cm": null,
-      "nota": "Telesilla solo para uso turístico desde el 18/12"
+      "nota": ""
     },
     "Navacerrada": {
       "estado": "cerrada",
@@ -83,111 +83,111 @@
       "nota": ""
     },
     "Valdelinares": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 4,
+      "espesor_cm": 50,
       "nota": ""
     },
     "Sierra Nevada": {
-      "estado": "abierta",
-      "km_abiertos": 2.8,
-      "espesor_cm": 40,
-      "nota": ""
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": "Cerrada hoy por condiciones meteorológicas adversas"
     },
     "Astún": {
       "estado": "cerrada",
       "km_abiertos": null,
       "espesor_cm": null,
-      "nota": "Reapertura prevista el 22/12"
+      "nota": "Cerrada hoy por condiciones meteorológicas adversas"
     },
     "Candanchú": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
-      "nota": "Reapertura prevista el 22/12"
+      "estado": "abierta",
+      "km_abiertos": 24.5,
+      "espesor_cm": 140,
+      "nota": ""
     },
     "Formigal": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 40,
+      "espesor_cm": 65,
       "nota": ""
     },
     "Panticosa": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 13,
+      "espesor_cm": 55,
       "nota": ""
     },
     "Cerler": {
       "estado": "abierta",
-      "km_abiertos": 24,
-      "espesor_cm": 70,
+      "km_abiertos": 25,
+      "espesor_cm": 90,
       "nota": ""
     },
     "Baqueira Beret": {
       "estado": "abierta",
-      "km_abiertos": 58,
-      "espesor_cm": 40,
+      "km_abiertos": 72,
+      "espesor_cm": 60,
       "nota": ""
     },
     "Boí Taüll": {
       "estado": "abierta",
       "km_abiertos": 14,
-      "espesor_cm": 40,
+      "espesor_cm": 50,
       "nota": ""
     },
     "Espot": {
       "estado": "abierta",
-      "km_abiertos": 2,
-      "espesor_cm": 20,
+      "km_abiertos": 7,
+      "espesor_cm": 25,
       "nota": ""
     },
     "Port Ainé": {
       "estado": "abierta",
-      "km_abiertos": 4,
-      "espesor_cm": 20,
+      "km_abiertos": 12,
+      "espesor_cm": 37,
       "nota": ""
     },
     "Tavascán": {
       "estado": "cerrada",
       "km_abiertos": null,
       "espesor_cm": null,
-      "nota": ""
+      "nota": "El telesilla principal no abrirá en la temporada 2026-2027"
     },
     "Port del Comte": {
       "estado": "abierta",
-      "km_abiertos": 6.5,
+      "km_abiertos": 5.9,
       "espesor_cm": 40,
       "nota": ""
     },
     "La Molina": {
       "estado": "abierta",
-      "km_abiertos": 4,
+      "km_abiertos": 11,
       "espesor_cm": 40,
       "nota": ""
     },
     "Masella": {
       "estado": "abierta",
-      "km_abiertos": 12,
-      "espesor_cm": 35,
+      "km_abiertos": 1,
+      "espesor_cm": 40,
       "nota": ""
     },
     "Vall de Núria": {
-      "estado": "turistico",
-      "km_abiertos": null,
-      "espesor_cm": null,
-      "nota": "Solo uso turístico hoy"
+      "estado": "abierta",
+      "km_abiertos": 4,
+      "espesor_cm": 30,
+      "nota": ""
     },
     "Vallter": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 1,
+      "espesor_cm": 20,
       "nota": ""
     },
     "Grandvalira": {
       "estado": "abierta",
-      "km_abiertos": 40,
-      "espesor_cm": 60,
+      "km_abiertos": 81,
+      "espesor_cm": 70,
       "nota": ""
     }
   }
