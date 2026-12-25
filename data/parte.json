@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-22",
-  "actualizado_en": "2026-12-23T08:44:29+01:00",
+  "fecha": "2026-12-24",
+  "actualizado_en": "2026-12-25T08:43:34+01:00",
   "actualizado_por": "claude-code",
   "fuente": "https://www.infonieve.es/parte-de-nieve/",
   "estaciones": {
     "Covatilla": {
-      "estado": "cerrada",
+      "estado": "turistico",
       "km_abiertos": null,
       "espesor_cm": null,
-      "nota": ""
+      "nota": "Solo uso turístico, sin pistas abiertas"
     },
     "Navacerrada": {
       "estado": "cerrada",
@@ -41,15 +41,15 @@
       "nota": ""
     },
     "Valgrande-Pajares": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 0.8,
+      "espesor_cm": 25,
       "nota": ""
     },
     "Fuentes de Invierno": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 2.71,
+      "espesor_cm": 40,
       "nota": ""
     },
     "Alto Campoo": {
@@ -84,68 +84,68 @@
     },
     "Valdelinares": {
       "estado": "abierta",
-      "km_abiertos": 4,
+      "km_abiertos": 5.6,
       "espesor_cm": 50,
       "nota": ""
     },
     "Sierra Nevada": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
-      "nota": "Cerrada hoy por condiciones meteorológicas adversas"
+      "estado": "abierta",
+      "km_abiertos": 10.1,
+      "espesor_cm": 40,
+      "nota": ""
     },
     "Astún": {
       "estado": "cerrada",
       "km_abiertos": null,
       "espesor_cm": null,
-      "nota": "Cerrada hoy por condiciones meteorológicas adversas"
+      "nota": ""
     },
     "Candanchú": {
-      "estado": "abierta",
-      "km_abiertos": 24.5,
-      "espesor_cm": 140,
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
       "nota": ""
     },
     "Formigal": {
       "estado": "abierta",
-      "km_abiertos": 40,
-      "espesor_cm": 65,
+      "km_abiertos": 99,
+      "espesor_cm": 130,
       "nota": ""
     },
     "Panticosa": {
       "estado": "abierta",
-      "km_abiertos": 13,
-      "espesor_cm": 55,
+      "km_abiertos": 20,
+      "espesor_cm": 110,
       "nota": ""
     },
     "Cerler": {
       "estado": "abierta",
-      "km_abiertos": 25,
+      "km_abiertos": 28,
       "espesor_cm": 90,
       "nota": ""
     },
     "Baqueira Beret": {
       "estado": "abierta",
-      "km_abiertos": 72,
-      "espesor_cm": 60,
+      "km_abiertos": 100,
+      "espesor_cm": 100,
       "nota": ""
     },
     "Boí Taüll": {
       "estado": "abierta",
-      "km_abiertos": 14,
-      "espesor_cm": 50,
+      "km_abiertos": 17,
+      "espesor_cm": 60,
       "nota": ""
     },
     "Espot": {
       "estado": "abierta",
-      "km_abiertos": 7,
+      "km_abiertos": 8,
       "espesor_cm": 25,
       "nota": ""
     },
     "Port Ainé": {
       "estado": "abierta",
-      "km_abiertos": 12,
-      "espesor_cm": 37,
+      "km_abiertos": 15,
+      "espesor_cm": 40,
       "nota": ""
     },
     "Tavascán": {
@@ -156,38 +156,38 @@
     },
     "Port del Comte": {
       "estado": "abierta",
-      "km_abiertos": 5.9,
+      "km_abiertos": 13.1,
       "espesor_cm": 40,
       "nota": ""
     },
     "La Molina": {
       "estado": "abierta",
-      "km_abiertos": 11,
+      "km_abiertos": 19,
       "espesor_cm": 40,
       "nota": ""
     },
     "Masella": {
       "estado": "abierta",
-      "km_abiertos": 1,
-      "espesor_cm": 40,
+      "km_abiertos": 31,
+      "espesor_cm": 50,
       "nota": ""
     },
     "Vall de Núria": {
       "estado": "abierta",
-      "km_abiertos": 4,
+      "km_abiertos": 5,
       "espesor_cm": 30,
       "nota": ""
     },
     "Vallter": {
-      "estado": "abierta",
-      "km_abiertos": 1,
-      "espesor_cm": 20,
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
       "nota": ""
     },
     "Grandvalira": {
       "estado": "abierta",
-      "km_abiertos": 81,
-      "espesor_cm": 70,
+      "km_abiertos": 115,
+      "espesor_cm": 100,
       "nota": ""
     }
   }
