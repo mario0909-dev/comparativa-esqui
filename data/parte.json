@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-24",
-  "actualizado_en": "2026-12-25T08:43:34+01:00",
+  "fecha": "2026-12-26",
+  "actualizado_en": "2026-12-26T08:43:29+01:00",
   "actualizado_por": "claude-code",
   "fuente": "https://www.infonieve.es/parte-de-nieve/",
   "estaciones": {
@@ -42,13 +42,13 @@
     },
     "Valgrande-Pajares": {
       "estado": "abierta",
-      "km_abiertos": 0.8,
+      "km_abiertos": 0.6,
       "espesor_cm": 25,
       "nota": ""
     },
     "Fuentes de Invierno": {
       "estado": "abierta",
-      "km_abiertos": 2.71,
+      "km_abiertos": 3.29,
       "espesor_cm": 40,
       "nota": ""
     },
@@ -59,10 +59,10 @@
       "nota": ""
     },
     "Manzaneda": {
-      "estado": "cerrada",
+      "estado": "turistico",
       "km_abiertos": null,
       "espesor_cm": null,
-      "nota": ""
+      "nota": "Solo uso turístico, sin pistas abiertas"
     },
     "El Morredero": {
       "estado": "sin_servicio",
@@ -71,80 +71,80 @@
       "nota": ""
     },
     "Valdezcaray": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 7.59,
+      "espesor_cm": 60,
       "nota": ""
     },
     "Javalambre": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 5.6,
+      "espesor_cm": 40,
       "nota": ""
     },
     "Valdelinares": {
       "estado": "abierta",
-      "km_abiertos": 5.6,
+      "km_abiertos": 6.8,
       "espesor_cm": 50,
       "nota": ""
     },
     "Sierra Nevada": {
       "estado": "abierta",
-      "km_abiertos": 10.1,
+      "km_abiertos": 10.9,
       "espesor_cm": 40,
       "nota": ""
     },
     "Astún": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 40.5,
+      "espesor_cm": 110,
       "nota": ""
     },
     "Candanchú": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 45.5,
+      "espesor_cm": 140,
       "nota": ""
     },
     "Formigal": {
       "estado": "abierta",
-      "km_abiertos": 99,
+      "km_abiertos": 108,
       "espesor_cm": 130,
       "nota": ""
     },
     "Panticosa": {
       "estado": "abierta",
-      "km_abiertos": 20,
+      "km_abiertos": 26,
       "espesor_cm": 110,
       "nota": ""
     },
     "Cerler": {
       "estado": "abierta",
-      "km_abiertos": 28,
+      "km_abiertos": 42,
       "espesor_cm": 90,
       "nota": ""
     },
     "Baqueira Beret": {
       "estado": "abierta",
-      "km_abiertos": 100,
+      "km_abiertos": 133,
       "espesor_cm": 100,
       "nota": ""
     },
     "Boí Taüll": {
       "estado": "abierta",
-      "km_abiertos": 17,
+      "km_abiertos": 15,
       "espesor_cm": 60,
       "nota": ""
     },
     "Espot": {
       "estado": "abierta",
-      "km_abiertos": 8,
+      "km_abiertos": 17,
       "espesor_cm": 25,
       "nota": ""
     },
     "Port Ainé": {
       "estado": "abierta",
-      "km_abiertos": 15,
+      "km_abiertos": 17,
       "espesor_cm": 40,
       "nota": ""
     },
@@ -156,19 +156,19 @@
     },
     "Port del Comte": {
       "estado": "abierta",
-      "km_abiertos": 13.1,
+      "km_abiertos": 13.7,
       "espesor_cm": 40,
       "nota": ""
     },
     "La Molina": {
       "estado": "abierta",
-      "km_abiertos": 19,
+      "km_abiertos": 23,
       "espesor_cm": 40,
       "nota": ""
     },
     "Masella": {
       "estado": "abierta",
-      "km_abiertos": 31,
+      "km_abiertos": 29,
       "espesor_cm": 50,
       "nota": ""
     },
@@ -179,14 +179,14 @@
       "nota": ""
     },
     "Vallter": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
+      "estado": "abierta",
+      "km_abiertos": 1,
+      "espesor_cm": 20,
       "nota": ""
     },
     "Grandvalira": {
       "estado": "abierta",
-      "km_abiertos": 115,
+      "km_abiertos": 138,
       "espesor_cm": 100,
       "nota": ""
     }
