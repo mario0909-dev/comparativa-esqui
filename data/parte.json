@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-26",
-  "actualizado_en": "2026-12-27T08:43:31+01:00",
+  "fecha": "2026-12-27",
+  "actualizado_en": "2026-12-28T08:43:48+01:00",
   "actualizado_por": "claude-code",
   "fuente": "https://www.infonieve.es/parte-de-nieve/",
   "estaciones": {
@@ -43,12 +43,12 @@
     "Valgrande-Pajares": {
       "estado": "abierta",
       "km_abiertos": 0.6,
-      "espesor_cm": 25,
+      "espesor_cm": 20,
       "nota": ""
     },
     "Fuentes de Invierno": {
       "estado": "abierta",
-      "km_abiertos": 4.41,
+      "km_abiertos": 7.21,
       "espesor_cm": 40,
       "nota": ""
     },
@@ -96,25 +96,25 @@
     },
     "Astún": {
       "estado": "abierta",
-      "km_abiertos": 40.5,
-      "espesor_cm": 110,
+      "km_abiertos": 37.5,
+      "espesor_cm": 100,
       "nota": ""
     },
     "Candanchú": {
       "estado": "abierta",
-      "km_abiertos": 43,
-      "espesor_cm": 160,
+      "km_abiertos": 37,
+      "espesor_cm": 150,
       "nota": ""
     },
     "Formigal": {
       "estado": "abierta",
-      "km_abiertos": 109,
+      "km_abiertos": 108,
       "espesor_cm": 130,
       "nota": ""
     },
     "Panticosa": {
       "estado": "abierta",
-      "km_abiertos": 23,
+      "km_abiertos": 22,
       "espesor_cm": 110,
       "nota": ""
     },
@@ -126,7 +126,7 @@
     },
     "Baqueira Beret": {
       "estado": "abierta",
-      "km_abiertos": 140,
+      "km_abiertos": 133,
       "espesor_cm": 100,
       "nota": ""
     },
@@ -162,7 +162,7 @@
     },
     "La Molina": {
       "estado": "abierta",
-      "km_abiertos": 22,
+      "km_abiertos": 19,
       "espesor_cm": 40,
       "nota": ""
     },
@@ -174,7 +174,7 @@
     },
     "Vall de Núria": {
       "estado": "abierta",
-      "km_abiertos": 5,
+      "km_abiertos": 1,
       "espesor_cm": 30,
       "nota": ""
     },
@@ -186,7 +186,7 @@
     },
     "Grandvalira": {
       "estado": "abierta",
-      "km_abiertos": 136,
+      "km_abiertos": 129,
       "espesor_cm": 100,
       "nota": ""
     }
