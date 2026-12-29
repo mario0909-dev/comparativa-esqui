@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-27",
-  "actualizado_en": "2026-12-28T08:43:48+01:00",
+  "fecha": "2026-12-28",
+  "actualizado_en": "2026-12-29T08:43:32+01:00",
   "actualizado_por": "claude-code",
   "fuente": "https://www.infonieve.es/parte-de-nieve/",
   "estaciones": {
     "Covatilla": {
-      "estado": "turistico",
+      "estado": "cerrada",
       "km_abiertos": null,
       "espesor_cm": null,
-      "nota": "Solo uso turístico, sin pistas abiertas"
+      "nota": ""
     },
     "Navacerrada": {
       "estado": "cerrada",
@@ -31,7 +31,7 @@
     "San Isidro": {
       "estado": "abierta",
       "km_abiertos": 10.07,
-      "espesor_cm": 50,
+      "espesor_cm": 45,
       "nota": ""
     },
     "Leitariegos": {
@@ -42,14 +42,14 @@
     },
     "Valgrande-Pajares": {
       "estado": "abierta",
-      "km_abiertos": 0.6,
-      "espesor_cm": 20,
+      "km_abiertos": 0.3,
+      "espesor_cm": 15,
       "nota": ""
     },
     "Fuentes de Invierno": {
       "estado": "abierta",
-      "km_abiertos": 7.21,
-      "espesor_cm": 40,
+      "km_abiertos": 4.2,
+      "espesor_cm": 20,
       "nota": ""
     },
     "Alto Campoo": {
@@ -72,8 +72,8 @@
     },
     "Valdezcaray": {
       "estado": "abierta",
-      "km_abiertos": 6.44,
-      "espesor_cm": 60,
+      "km_abiertos": 1.09,
+      "espesor_cm": 40,
       "nota": ""
     },
     "Javalambre": {
@@ -85,7 +85,7 @@
     "Valdelinares": {
       "estado": "abierta",
       "km_abiertos": 6.8,
-      "espesor_cm": 50,
+      "espesor_cm": 45,
       "nota": ""
     },
     "Sierra Nevada": {
@@ -96,26 +96,26 @@
     },
     "Astún": {
       "estado": "abierta",
-      "km_abiertos": 37.5,
+      "km_abiertos": 38,
       "espesor_cm": 100,
       "nota": ""
     },
     "Candanchú": {
       "estado": "abierta",
       "km_abiertos": 37,
-      "espesor_cm": 150,
+      "espesor_cm": 130,
       "nota": ""
     },
     "Formigal": {
       "estado": "abierta",
-      "km_abiertos": 108,
-      "espesor_cm": 130,
+      "km_abiertos": 107,
+      "espesor_cm": 125,
       "nota": ""
     },
     "Panticosa": {
       "estado": "abierta",
       "km_abiertos": 22,
-      "espesor_cm": 110,
+      "espesor_cm": 105,
       "nota": ""
     },
     "Cerler": {
@@ -126,7 +126,7 @@
     },
     "Baqueira Beret": {
       "estado": "abierta",
-      "km_abiertos": 133,
+      "km_abiertos": 125,
       "espesor_cm": 100,
       "nota": ""
     },
@@ -138,7 +138,7 @@
     },
     "Espot": {
       "estado": "abierta",
-      "km_abiertos": 11,
+      "km_abiertos": 13,
       "espesor_cm": 25,
       "nota": ""
     },
@@ -156,13 +156,13 @@
     },
     "Port del Comte": {
       "estado": "abierta",
-      "km_abiertos": 6.5,
+      "km_abiertos": 8.7,
       "espesor_cm": 30,
       "nota": ""
     },
     "La Molina": {
       "estado": "abierta",
-      "km_abiertos": 19,
+      "km_abiertos": 20,
       "espesor_cm": 40,
       "nota": ""
     },
@@ -174,7 +174,7 @@
     },
     "Vall de Núria": {
       "estado": "abierta",
-      "km_abiertos": 1,
+      "km_abiertos": 5,
       "espesor_cm": 30,
       "nota": ""
     },
@@ -186,7 +186,7 @@
     },
     "Grandvalira": {
       "estado": "abierta",
-      "km_abiertos": 129,
+      "km_abiertos": 133,
       "espesor_cm": 100,
       "nota": ""
     }
