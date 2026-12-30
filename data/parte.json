@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-28",
-  "actualizado_en": "2026-12-29T08:43:32+01:00",
+  "fecha": "2026-12-29",
+  "actualizado_en": "2026-12-30T08:43:32+01:00",
   "actualizado_por": "claude-code",
   "fuente": "https://www.infonieve.es/parte-de-nieve/",
   "estaciones": {
@@ -41,15 +41,15 @@
       "nota": ""
     },
     "Valgrande-Pajares": {
-      "estado": "abierta",
-      "km_abiertos": 0.3,
-      "espesor_cm": 15,
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
       "nota": ""
     },
     "Fuentes de Invierno": {
       "estado": "abierta",
-      "km_abiertos": 4.2,
-      "espesor_cm": 20,
+      "km_abiertos": 4.86,
+      "espesor_cm": 40,
       "nota": ""
     },
     "Alto Campoo": {
@@ -72,7 +72,7 @@
     },
     "Valdezcaray": {
       "estado": "abierta",
-      "km_abiertos": 1.09,
+      "km_abiertos": 4.34,
       "espesor_cm": 40,
       "nota": ""
     },
@@ -96,43 +96,43 @@
     },
     "Astún": {
       "estado": "abierta",
-      "km_abiertos": 38,
+      "km_abiertos": 34.5,
       "espesor_cm": 100,
       "nota": ""
     },
     "Candanchú": {
       "estado": "abierta",
-      "km_abiertos": 37,
+      "km_abiertos": 34,
       "espesor_cm": 130,
       "nota": ""
     },
     "Formigal": {
       "estado": "abierta",
-      "km_abiertos": 107,
+      "km_abiertos": 105,
       "espesor_cm": 125,
       "nota": ""
     },
     "Panticosa": {
       "estado": "abierta",
-      "km_abiertos": 22,
+      "km_abiertos": 20,
       "espesor_cm": 105,
       "nota": ""
     },
     "Cerler": {
       "estado": "abierta",
-      "km_abiertos": 39,
-      "espesor_cm": 90,
+      "km_abiertos": 38,
+      "espesor_cm": 80,
       "nota": ""
     },
     "Baqueira Beret": {
       "estado": "abierta",
-      "km_abiertos": 125,
+      "km_abiertos": 130,
       "espesor_cm": 100,
       "nota": ""
     },
     "Boí Taüll": {
       "estado": "abierta",
-      "km_abiertos": 17,
+      "km_abiertos": 19,
       "espesor_cm": 60,
       "nota": ""
     },
@@ -151,7 +151,7 @@
     "Tavascán": {
       "estado": "abierta",
       "km_abiertos": 0.1,
-      "espesor_cm": 50,
+      "espesor_cm": 30,
       "nota": "El telesilla principal no abrirá en la temporada 2026-2027"
     },
     "Port del Comte": {
@@ -169,7 +169,7 @@
     "Masella": {
       "estado": "abierta",
       "km_abiertos": 32,
-      "espesor_cm": 50,
+      "espesor_cm": 40,
       "nota": ""
     },
     "Vall de Núria": {
@@ -186,7 +186,7 @@
     },
     "Grandvalira": {
       "estado": "abierta",
-      "km_abiertos": 133,
+      "km_abiertos": 129,
       "espesor_cm": 100,
       "nota": ""
     }
