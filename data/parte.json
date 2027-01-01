@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-30",
-  "actualizado_en": "2026-12-31T08:43:17+01:00",
+  "fecha": "2026-12-31",
+  "actualizado_en": "2027-01-01T08:44:13+01:00",
   "actualizado_por": "claude-code",
   "fuente": "https://www.infonieve.es/parte-de-nieve/",
   "estaciones": {
     "Covatilla": {
-      "estado": "cerrada",
+      "estado": "turistico",
       "km_abiertos": null,
       "espesor_cm": null,
-      "nota": ""
+      "nota": "Solo uso turístico, sin pistas abiertas"
     },
     "Navacerrada": {
       "estado": "cerrada",
@@ -29,10 +29,10 @@
       "nota": ""
     },
     "San Isidro": {
-      "estado": "abierta",
-      "km_abiertos": 10.07,
-      "espesor_cm": 45,
-      "nota": ""
+      "estado": "cerrada",
+      "km_abiertos": null,
+      "espesor_cm": null,
+      "nota": "Cerrada hoy por meteorología"
     },
     "Leitariegos": {
       "estado": "cerrada",
@@ -108,7 +108,7 @@
     },
     "Formigal": {
       "estado": "abierta",
-      "km_abiertos": 104,
+      "km_abiertos": 97,
       "espesor_cm": 125,
       "nota": ""
     },
@@ -138,7 +138,7 @@
     },
     "Espot": {
       "estado": "abierta",
-      "km_abiertos": 15,
+      "km_abiertos": 14,
       "espesor_cm": 25,
       "nota": ""
     },
@@ -156,7 +156,7 @@
     },
     "Port del Comte": {
       "estado": "abierta",
-      "km_abiertos": 8.7,
+      "km_abiertos": 6.9,
       "espesor_cm": 30,
       "nota": ""
     },
@@ -186,7 +186,7 @@
     },
     "Grandvalira": {
       "estado": "abierta",
-      "km_abiertos": 132,
+      "km_abiertos": 130,
       "espesor_cm": 100,
       "nota": ""
     }
