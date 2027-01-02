@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-31",
-  "actualizado_en": "2027-01-01T08:44:13+01:00",
+  "fecha": "2027-01-01",
+  "actualizado_en": "2027-01-02T08:43:39+01:00",
   "actualizado_por": "claude-code",
   "fuente": "https://www.infonieve.es/parte-de-nieve/",
   "estaciones": {
@@ -29,10 +29,10 @@
       "nota": ""
     },
     "San Isidro": {
-      "estado": "cerrada",
-      "km_abiertos": null,
-      "espesor_cm": null,
-      "nota": "Cerrada hoy por meteorología"
+      "estado": "abierta",
+      "km_abiertos": 10.07,
+      "espesor_cm": 45,
+      "nota": ""
     },
     "Leitariegos": {
       "estado": "cerrada",
@@ -41,16 +41,16 @@
       "nota": ""
     },
     "Valgrande-Pajares": {
-      "estado": "cerrada",
+      "estado": "turistico",
       "km_abiertos": null,
       "espesor_cm": null,
-      "nota": ""
+      "nota": "Solo uso turístico, sin pistas abiertas"
     },
     "Fuentes de Invierno": {
       "estado": "abierta",
       "km_abiertos": 6.56,
       "espesor_cm": 40,
-      "nota": ""
+      "nota": "Previsión de apertura según el parte"
     },
     "Alto Campoo": {
       "estado": "cerrada",
@@ -85,7 +85,7 @@
     "Valdelinares": {
       "estado": "abierta",
       "km_abiertos": 6.8,
-      "espesor_cm": 45,
+      "espesor_cm": 50,
       "nota": ""
     },
     "Sierra Nevada": {
@@ -96,7 +96,7 @@
     },
     "Astún": {
       "estado": "abierta",
-      "km_abiertos": 34.5,
+      "km_abiertos": 34,
       "espesor_cm": 100,
       "nota": ""
     },
@@ -108,7 +108,7 @@
     },
     "Formigal": {
       "estado": "abierta",
-      "km_abiertos": 97,
+      "km_abiertos": 101,
       "espesor_cm": 125,
       "nota": ""
     },
@@ -126,7 +126,7 @@
     },
     "Baqueira Beret": {
       "estado": "abierta",
-      "km_abiertos": 120,
+      "km_abiertos": 132,
       "espesor_cm": 100,
       "nota": ""
     },
@@ -186,7 +186,7 @@
     },
     "Grandvalira": {
       "estado": "abierta",
-      "km_abiertos": 130,
+      "km_abiertos": 131,
       "espesor_cm": 100,
       "nota": ""
     }
